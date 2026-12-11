@@ -1,0 +1,44 @@
+package com.alibaba.fastjson.serializer;
+
+import java.io.IOException;
+import java.lang.reflect.Type;
+import java.text.DecimalFormat;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+public class DoubleSerializer implements ObjectSerializer {
+    public static final DoubleSerializer instance = new DoubleSerializer();
+    private DecimalFormat decimalFormat;
+
+    public DoubleSerializer() {
+        this.decimalFormat = null;
+    }
+
+    @Override // com.alibaba.fastjson.serializer.ObjectSerializer
+    public void write(JSONSerializer jSONSerializer, Object obj, Object obj2, Type type, int i3) throws IOException {
+        SerializeWriter serializeWriter = jSONSerializer.out;
+        if (obj == null) {
+            serializeWriter.writeNull(SerializerFeature.WriteNullNumberAsZero);
+            return;
+        }
+        double dDoubleValue = ((Double) obj).doubleValue();
+        if (Double.isNaN(dDoubleValue) || Double.isInfinite(dDoubleValue)) {
+            serializeWriter.writeNull();
+            return;
+        }
+        DecimalFormat decimalFormat = this.decimalFormat;
+        if (decimalFormat == null) {
+            serializeWriter.writeDouble(dDoubleValue, true);
+        } else {
+            serializeWriter.write(decimalFormat.format(dDoubleValue));
+        }
+    }
+
+    public DoubleSerializer(DecimalFormat decimalFormat) {
+        this.decimalFormat = decimalFormat;
+    }
+
+    public DoubleSerializer(String str) {
+        this(new DecimalFormat(str));
+    }
+}

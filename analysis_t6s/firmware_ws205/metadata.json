@@ -1,0 +1,11 @@
+{
+  "versionName": "0.3.0",
+  "versionCode": 30,
+  "publishTime": "2026-05-27 07:44:06",
+  "fileSize": 1055456,
+  "fileMd5": "2a316b2276cc40f2af448eb842e961a5",
+  "fileName": "update_WS205_CN_v0.3.0_251120.ufw",
+  "sha256": "2fc43054a7986af067594c0b1af70ae9abd7aaff067d3427c3b0f1f9e29c61b3",
+  "metadata_url": "https://api3.ugreeniot.com/app/v1/software/version/latest_issued?serialNo=t6s_ota",
+  "download_host": "dl-us.ugreeniot.com"
+}

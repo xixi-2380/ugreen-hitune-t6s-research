@@ -1,0 +1,25 @@
+package com.baidu.mapsdkplatform.comapi.map.a;
+
+import com.baidu.mapapi.map.track.TraceOverlay;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+class f implements Runnable {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    final /* synthetic */ TraceOverlay f18156a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    final /* synthetic */ c f18157b;
+
+    public f(c cVar, TraceOverlay traceOverlay) {
+        this.f18157b = cVar;
+        this.f18156a = traceOverlay;
+    }
+
+    @Override // java.lang.Runnable
+    public void run() {
+        this.f18157b.c(this.f18156a);
+        this.f18157b.f18144a.a();
+    }
+}

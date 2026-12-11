@@ -1,0 +1,84 @@
+package kotlinx.coroutines.channels;
+
+import java.util.Map;
+import kotlin.Metadata;
+import kotlin.Pair;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.CoroutineSingletons;
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes5.dex */
+@Metadata(k = 3, mv = {1, 9, 0}, xi = 48)
+@Wb.c(c = "kotlinx.coroutines.channels.ChannelsKt__DeprecatedKt", f = "Deprecated.kt", l = {517}, m = "toMap")
+final class ChannelsKt__DeprecatedKt$toMap$2<K, V, M extends Map<? super K, ? super V>> extends ContinuationImpl {
+    Object L$0;
+    Object L$1;
+    Object L$2;
+    int label;
+    /* synthetic */ Object result;
+
+    public ChannelsKt__DeprecatedKt$toMap$2(Continuation<? super ChannelsKt__DeprecatedKt$toMap$2> continuation) {
+        super(continuation);
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        ChannelsKt__DeprecatedKt$toMap$2<K, V, M> channelsKt__DeprecatedKt$toMap$2;
+        this.result = obj;
+        int i3 = this.label | Integer.MIN_VALUE;
+        this.label = i3;
+        if ((i3 & Integer.MIN_VALUE) != 0) {
+            this.label = i3 - Integer.MIN_VALUE;
+            channelsKt__DeprecatedKt$toMap$2 = this;
+        } else {
+            channelsKt__DeprecatedKt$toMap$2 = new ChannelsKt__DeprecatedKt$toMap$2<>(this);
+        }
+        Object objA = channelsKt__DeprecatedKt$toMap$2.result;
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        int i10 = channelsKt__DeprecatedKt$toMap$2.label;
+        r rVar = null;
+        if (i10 == 0) {
+            kotlin.f.b(objA);
+            try {
+                throw null;
+            } catch (Throwable th) {
+                th = th;
+            }
+        } else {
+            if (i10 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            b bVar = (b) channelsKt__DeprecatedKt$toMap$2.L$2;
+            r rVar2 = (r) channelsKt__DeprecatedKt$toMap$2.L$1;
+            Map map = (Map) channelsKt__DeprecatedKt$toMap$2.L$0;
+            try {
+                kotlin.f.b(objA);
+                while (((Boolean) objA).booleanValue()) {
+                    Pair pair = (Pair) bVar.c();
+                    map.put(pair.getFirst(), pair.getSecond());
+                    channelsKt__DeprecatedKt$toMap$2.L$0 = map;
+                    channelsKt__DeprecatedKt$toMap$2.L$1 = rVar2;
+                    channelsKt__DeprecatedKt$toMap$2.L$2 = bVar;
+                    channelsKt__DeprecatedKt$toMap$2.label = 1;
+                    objA = bVar.a(channelsKt__DeprecatedKt$toMap$2);
+                    if (objA == coroutineSingletons) {
+                        return coroutineSingletons;
+                    }
+                }
+                rVar2.a(null);
+                return map;
+            } catch (Throwable th2) {
+                th = th2;
+                rVar = rVar2;
+            }
+        }
+        try {
+            throw th;
+        } catch (Throwable th3) {
+            l.e(rVar, th);
+            throw th3;
+        }
+    }
+}

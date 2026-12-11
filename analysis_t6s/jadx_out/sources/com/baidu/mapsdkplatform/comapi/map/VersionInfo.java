@@ -1,0 +1,23 @@
+package com.baidu.mapsdkplatform.comapi.map;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+public class VersionInfo {
+    public static final String KIT_NAME = "BaiduMapSDK_map_v";
+    protected static final String MAP_APPROVAL_NUMBER = "GS(2022)460号";
+    protected static final String MAP_COPYRIGHT = "长地万方\nMapbox\nMapKin\n樂客LocalKing PalmCit\nESO DigitalGlobal spaceview\nOSRM Copyright ©2017, Project OSRMcontributors, all rights reserved\nHERE© 2019 HERE, all rights reserved\nOpenStreetMap© OpenStreetMapContributor;(OSMF)";
+    protected static final String MAP_MAPPING_QUALIFICATION = "甲测资字11111342";
+    public static final String VERSION_DESC = "baidumapapi_map";
+
+    public static String getApiVersion() {
+        return com.baidu.mapapi.VersionInfo.VERSION_INFO;
+    }
+
+    public static String getKitName() {
+        return "BaiduMapSDK_map_v7_5_5";
+    }
+
+    public static String getVersionDesc() {
+        return VERSION_DESC;
+    }
+}

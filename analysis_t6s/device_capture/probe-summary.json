@@ -1,0 +1,43 @@
+{
+  "requests_checked": 10,
+  "all_requests_read_only": true,
+  "response_checksum": "CRC-16/CCITT-FALSE, little-endian",
+  "valid_response_commands": [
+    1,
+    4,
+    13,
+    13,
+    1,
+    4,
+    13,
+    13,
+    1,
+    4,
+    13,
+    13
+  ],
+  "firmware_left": "0.3.0",
+  "firmware_right": "0.3.0",
+  "device_state": {
+    "left_battery": 60,
+    "right_battery": 50,
+    "case_battery_raw": 255,
+    "noise_mode": 160,
+    "eq_mode": 0,
+    "dual_link": 1
+  },
+  "connected_device_slots": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2
+  ],
+  "eq_query": {
+    "elapsed_seconds": 89.159,
+    "received_bytes_after_query": 196,
+    "app_frame_header_for_cmd32_seen": false
+  },
+  "transport_errors": []
+}

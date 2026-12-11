@@ -1,0 +1,433 @@
+package o0;
+
+import android.R;
+import android.graphics.Rect;
+import android.os.Build;
+import android.os.Bundle;
+import android.text.SpannableString;
+import android.text.TextUtils;
+import android.view.accessibility.AccessibilityNodeInfo;
+import androidx.activity.AbstractC0298a;
+import com.iflytek.sparkchain.utils.DataUtil;
+import java.util.ArrayList;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class e {
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static int f36227d;
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final AccessibilityNodeInfo f36228a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public int f36229b = -1;
+    public int c = -1;
+
+    public e(AccessibilityNodeInfo accessibilityNodeInfo) {
+        this.f36228a = accessibilityNodeInfo;
+    }
+
+    public static String e(int i3) {
+        if (i3 == 1) {
+            return "ACTION_FOCUS";
+        }
+        if (i3 == 2) {
+            return "ACTION_CLEAR_FOCUS";
+        }
+        switch (i3) {
+            case 4:
+                return "ACTION_SELECT";
+            case 8:
+                return "ACTION_CLEAR_SELECTION";
+            case 16:
+                return "ACTION_CLICK";
+            case 32:
+                return "ACTION_LONG_CLICK";
+            case 64:
+                return "ACTION_ACCESSIBILITY_FOCUS";
+            case 128:
+                return "ACTION_CLEAR_ACCESSIBILITY_FOCUS";
+            case 256:
+                return "ACTION_NEXT_AT_MOVEMENT_GRANULARITY";
+            case 512:
+                return "ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY";
+            case 1024:
+                return "ACTION_NEXT_HTML_ELEMENT";
+            case 2048:
+                return "ACTION_PREVIOUS_HTML_ELEMENT";
+            case 4096:
+                return "ACTION_SCROLL_FORWARD";
+            case 8192:
+                return "ACTION_SCROLL_BACKWARD";
+            case 16384:
+                return "ACTION_COPY";
+            case 32768:
+                return "ACTION_PASTE";
+            case DataUtil.SIZE_64K /* 65536 */:
+                return "ACTION_CUT";
+            case 131072:
+                return "ACTION_SET_SELECTION";
+            case 262144:
+                return "ACTION_EXPAND";
+            case 524288:
+                return "ACTION_COLLAPSE";
+            case 2097152:
+                return "ACTION_SET_TEXT";
+            case R.id.accessibilityActionMoveWindow:
+                return "ACTION_MOVE_WINDOW";
+            case R.id.accessibilityActionScrollInDirection:
+                return "ACTION_SCROLL_IN_DIRECTION";
+            default:
+                switch (i3) {
+                    case R.id.accessibilityActionShowOnScreen:
+                        return "ACTION_SHOW_ON_SCREEN";
+                    case R.id.accessibilityActionScrollToPosition:
+                        return "ACTION_SCROLL_TO_POSITION";
+                    case R.id.accessibilityActionScrollUp:
+                        return "ACTION_SCROLL_UP";
+                    case R.id.accessibilityActionScrollLeft:
+                        return "ACTION_SCROLL_LEFT";
+                    case R.id.accessibilityActionScrollDown:
+                        return "ACTION_SCROLL_DOWN";
+                    case R.id.accessibilityActionScrollRight:
+                        return "ACTION_SCROLL_RIGHT";
+                    case R.id.accessibilityActionContextClick:
+                        return "ACTION_CONTEXT_CLICK";
+                    case R.id.accessibilityActionSetProgress:
+                        return "ACTION_SET_PROGRESS";
+                    default:
+                        switch (i3) {
+                            case R.id.accessibilityActionShowTooltip:
+                                return "ACTION_SHOW_TOOLTIP";
+                            case R.id.accessibilityActionHideTooltip:
+                                return "ACTION_HIDE_TOOLTIP";
+                            case R.id.accessibilityActionPageUp:
+                                return "ACTION_PAGE_UP";
+                            case R.id.accessibilityActionPageDown:
+                                return "ACTION_PAGE_DOWN";
+                            case R.id.accessibilityActionPageLeft:
+                                return "ACTION_PAGE_LEFT";
+                            case R.id.accessibilityActionPageRight:
+                                return "ACTION_PAGE_RIGHT";
+                            case R.id.accessibilityActionPressAndHold:
+                                return "ACTION_PRESS_AND_HOLD";
+                            default:
+                                switch (i3) {
+                                    case R.id.accessibilityActionImeEnter:
+                                        return "ACTION_IME_ENTER";
+                                    case R.id.accessibilityActionDragStart:
+                                        return "ACTION_DRAG_START";
+                                    case R.id.accessibilityActionDragDrop:
+                                        return "ACTION_DRAG_DROP";
+                                    case R.id.accessibilityActionDragCancel:
+                                        return "ACTION_DRAG_CANCEL";
+                                    default:
+                                        return "ACTION_UNKNOWN";
+                                }
+                        }
+                }
+        }
+    }
+
+    public static e l() {
+        return new e(AccessibilityNodeInfo.obtain());
+    }
+
+    public final void A(boolean z10) {
+        if (Build.VERSION.SDK_INT >= 26) {
+            this.f36228a.setShowingHintText(z10);
+        } else {
+            m(4, z10);
+        }
+    }
+
+    public final void B(CharSequence charSequence) {
+        this.f36228a.setText(charSequence);
+    }
+
+    public final void C(String str) {
+        int i3 = Build.VERSION.SDK_INT;
+        AccessibilityNodeInfo accessibilityNodeInfo = this.f36228a;
+        if (i3 >= 28) {
+            accessibilityNodeInfo.setTooltipText(str);
+        } else {
+            accessibilityNodeInfo.getExtras().putCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.TOOLTIP_TEXT_KEY", str);
+        }
+    }
+
+    public final void a(int i3) {
+        this.f36228a.addAction(i3);
+    }
+
+    public final void b(d dVar) {
+        this.f36228a.addAction((AccessibilityNodeInfo.AccessibilityAction) dVar.f36224a);
+    }
+
+    public final ArrayList c(String str) {
+        AccessibilityNodeInfo accessibilityNodeInfo = this.f36228a;
+        ArrayList<Integer> integerArrayList = accessibilityNodeInfo.getExtras().getIntegerArrayList(str);
+        if (integerArrayList != null) {
+            return integerArrayList;
+        }
+        ArrayList<Integer> arrayList = new ArrayList<>();
+        accessibilityNodeInfo.getExtras().putIntegerArrayList(str, arrayList);
+        return arrayList;
+    }
+
+    public final ArrayList d() {
+        List<AccessibilityNodeInfo.AccessibilityAction> actionList = this.f36228a.getActionList();
+        ArrayList arrayList = new ArrayList();
+        int size = actionList.size();
+        for (int i3 = 0; i3 < size; i3++) {
+            arrayList.add(new d(actionList.get(i3), 0, null, null, null));
+        }
+        return arrayList;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || !(obj instanceof e)) {
+            return false;
+        }
+        e eVar = (e) obj;
+        AccessibilityNodeInfo accessibilityNodeInfo = eVar.f36228a;
+        AccessibilityNodeInfo accessibilityNodeInfo2 = this.f36228a;
+        if (accessibilityNodeInfo2 == null) {
+            if (accessibilityNodeInfo != null) {
+                return false;
+            }
+        } else if (!accessibilityNodeInfo2.equals(accessibilityNodeInfo)) {
+            return false;
+        }
+        return this.c == eVar.c && this.f36229b == eVar.f36229b;
+    }
+
+    public final boolean f(int i3) {
+        Bundle extras = this.f36228a.getExtras();
+        return extras != null && (extras.getInt("androidx.view.accessibility.AccessibilityNodeInfoCompat.BOOLEAN_PROPERTY_KEY", 0) & i3) == i3;
+    }
+
+    public final void g(Rect rect) {
+        this.f36228a.getBoundsInParent(rect);
+    }
+
+    public final CharSequence h() {
+        int i3 = Build.VERSION.SDK_INT;
+        AccessibilityNodeInfo accessibilityNodeInfo = this.f36228a;
+        return i3 >= 26 ? accessibilityNodeInfo.getHintText() : accessibilityNodeInfo.getExtras().getCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.HINT_TEXT_KEY");
+    }
+
+    public final int hashCode() {
+        AccessibilityNodeInfo accessibilityNodeInfo = this.f36228a;
+        if (accessibilityNodeInfo == null) {
+            return 0;
+        }
+        return accessibilityNodeInfo.hashCode();
+    }
+
+    public final CharSequence i() {
+        boolean zIsEmpty = c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_START_KEY").isEmpty();
+        AccessibilityNodeInfo accessibilityNodeInfo = this.f36228a;
+        if (zIsEmpty) {
+            return accessibilityNodeInfo.getText();
+        }
+        ArrayList arrayListC = c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_START_KEY");
+        ArrayList arrayListC2 = c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_END_KEY");
+        ArrayList arrayListC3 = c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_FLAGS_KEY");
+        ArrayList arrayListC4 = c("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ID_KEY");
+        SpannableString spannableString = new SpannableString(TextUtils.substring(accessibilityNodeInfo.getText(), 0, accessibilityNodeInfo.getText().length()));
+        for (int i3 = 0; i3 < arrayListC.size(); i3++) {
+            spannableString.setSpan(new a(((Integer) arrayListC4.get(i3)).intValue(), this, accessibilityNodeInfo.getExtras().getInt("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ACTION_ID_KEY")), ((Integer) arrayListC.get(i3)).intValue(), ((Integer) arrayListC2.get(i3)).intValue(), ((Integer) arrayListC3.get(i3)).intValue());
+        }
+        return spannableString;
+    }
+
+    public final boolean j() {
+        return Build.VERSION.SDK_INT >= 28 ? this.f36228a.isScreenReaderFocusable() : f(1);
+    }
+
+    public final boolean k() {
+        return Build.VERSION.SDK_INT >= 26 ? this.f36228a.isShowingHintText() : f(4);
+    }
+
+    public final void m(int i3, boolean z10) {
+        Bundle extras = this.f36228a.getExtras();
+        if (extras != null) {
+            int i10 = extras.getInt("androidx.view.accessibility.AccessibilityNodeInfoCompat.BOOLEAN_PROPERTY_KEY", 0) & (~i3);
+            if (!z10) {
+                i3 = 0;
+            }
+            extras.putInt("androidx.view.accessibility.AccessibilityNodeInfoCompat.BOOLEAN_PROPERTY_KEY", i3 | i10);
+        }
+    }
+
+    public final void n(Rect rect) {
+        this.f36228a.setBoundsInParent(rect);
+    }
+
+    public final void o(boolean z10) {
+        this.f36228a.setCheckable(z10);
+    }
+
+    public final void p(CharSequence charSequence) {
+        this.f36228a.setClassName(charSequence);
+    }
+
+    public final void q(boolean z10) {
+        this.f36228a.setClickable(z10);
+    }
+
+    public final void r(com.ugreen.unisdk.h6magic.custom.ota.e eVar) {
+        this.f36228a.setCollectionInfo(eVar == null ? null : (AccessibilityNodeInfo.CollectionInfo) eVar.f29885b);
+    }
+
+    public final void s(we.h hVar) {
+        this.f36228a.setCollectionItemInfo((AccessibilityNodeInfo.CollectionItemInfo) hVar.f38329a);
+    }
+
+    public final void t(CharSequence charSequence) {
+        this.f36228a.setContentDescription(charSequence);
+    }
+
+    public final String toString() {
+        StringBuilder sb2 = new StringBuilder();
+        sb2.append(super.toString());
+        Rect rect = new Rect();
+        g(rect);
+        sb2.append("; boundsInParent: " + rect);
+        AccessibilityNodeInfo accessibilityNodeInfo = this.f36228a;
+        accessibilityNodeInfo.getBoundsInScreen(rect);
+        sb2.append("; boundsInScreen: " + rect);
+        int i3 = Build.VERSION.SDK_INT;
+        if (i3 >= 34) {
+            AbstractC0298a.b(accessibilityNodeInfo, rect);
+        } else {
+            Rect rect2 = (Rect) accessibilityNodeInfo.getExtras().getParcelable("androidx.view.accessibility.AccessibilityNodeInfoCompat.BOUNDS_IN_WINDOW_KEY");
+            if (rect2 != null) {
+                rect.set(rect2.left, rect2.top, rect2.right, rect2.bottom);
+            }
+        }
+        sb2.append("; boundsInWindow: " + rect);
+        sb2.append("; packageName: ");
+        sb2.append(accessibilityNodeInfo.getPackageName());
+        sb2.append("; className: ");
+        sb2.append(accessibilityNodeInfo.getClassName());
+        sb2.append("; text: ");
+        sb2.append(i());
+        sb2.append("; error: ");
+        sb2.append(accessibilityNodeInfo.getError());
+        sb2.append("; maxTextLength: ");
+        sb2.append(accessibilityNodeInfo.getMaxTextLength());
+        sb2.append("; stateDescription: ");
+        sb2.append(i3 >= 30 ? com.th3rdwave.safeareacontext.h.c(accessibilityNodeInfo) : accessibilityNodeInfo.getExtras().getCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.STATE_DESCRIPTION_KEY"));
+        sb2.append("; contentDescription: ");
+        sb2.append(accessibilityNodeInfo.getContentDescription());
+        sb2.append("; tooltipText: ");
+        sb2.append(i3 >= 28 ? accessibilityNodeInfo.getTooltipText() : accessibilityNodeInfo.getExtras().getCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.TOOLTIP_TEXT_KEY"));
+        sb2.append("; viewIdResName: ");
+        sb2.append(accessibilityNodeInfo.getViewIdResourceName());
+        sb2.append("; uniqueId: ");
+        sb2.append(i3 >= 33 ? D6.a.e(accessibilityNodeInfo) : accessibilityNodeInfo.getExtras().getString("androidx.view.accessibility.AccessibilityNodeInfoCompat.UNIQUE_ID_KEY"));
+        sb2.append("; checkable: ");
+        sb2.append(accessibilityNodeInfo.isCheckable());
+        sb2.append("; checked: ");
+        sb2.append(accessibilityNodeInfo.isChecked());
+        sb2.append("; fieldRequired: ");
+        sb2.append(accessibilityNodeInfo.getExtras().getBoolean("androidx.view.accessibility.AccessibilityNodeInfoCompat.IS_REQUIRED_KEY"));
+        sb2.append("; focusable: ");
+        sb2.append(accessibilityNodeInfo.isFocusable());
+        sb2.append("; focused: ");
+        sb2.append(accessibilityNodeInfo.isFocused());
+        sb2.append("; selected: ");
+        sb2.append(accessibilityNodeInfo.isSelected());
+        sb2.append("; clickable: ");
+        sb2.append(accessibilityNodeInfo.isClickable());
+        sb2.append("; longClickable: ");
+        sb2.append(accessibilityNodeInfo.isLongClickable());
+        sb2.append("; contextClickable: ");
+        sb2.append(accessibilityNodeInfo.isContextClickable());
+        sb2.append("; enabled: ");
+        sb2.append(accessibilityNodeInfo.isEnabled());
+        sb2.append("; password: ");
+        sb2.append(accessibilityNodeInfo.isPassword());
+        sb2.append("; scrollable: " + accessibilityNodeInfo.isScrollable());
+        sb2.append("; containerTitle: ");
+        sb2.append(i3 >= 34 ? AbstractC0298a.c(accessibilityNodeInfo) : accessibilityNodeInfo.getExtras().getCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.CONTAINER_TITLE_KEY"));
+        sb2.append("; granularScrollingSupported: ");
+        sb2.append(f(67108864));
+        sb2.append("; importantForAccessibility: ");
+        sb2.append(accessibilityNodeInfo.isImportantForAccessibility());
+        sb2.append("; visible: ");
+        sb2.append(accessibilityNodeInfo.isVisibleToUser());
+        sb2.append("; isTextSelectable: ");
+        sb2.append(i3 >= 33 ? D6.a.f(accessibilityNodeInfo) : f(8388608));
+        sb2.append("; accessibilityDataSensitive: ");
+        sb2.append(i3 >= 34 ? AbstractC0298a.d(accessibilityNodeInfo) : f(64));
+        sb2.append("; [");
+        ArrayList arrayListD = d();
+        for (int i10 = 0; i10 < arrayListD.size(); i10++) {
+            d dVar = (d) arrayListD.get(i10);
+            int iA = dVar.a();
+            Object obj = dVar.f36224a;
+            String strE = e(iA);
+            if (strE.equals("ACTION_UNKNOWN") && ((AccessibilityNodeInfo.AccessibilityAction) obj).getLabel() != null) {
+                strE = ((AccessibilityNodeInfo.AccessibilityAction) obj).getLabel().toString();
+            }
+            sb2.append(strE);
+            if (i10 != arrayListD.size() - 1) {
+                sb2.append(", ");
+            }
+        }
+        sb2.append("]");
+        return sb2.toString();
+    }
+
+    public final void u(boolean z10) {
+        if (Build.VERSION.SDK_INT >= 28) {
+            this.f36228a.setHeading(z10);
+        } else {
+            m(2, z10);
+        }
+    }
+
+    public final void v(String str) {
+        int i3 = Build.VERSION.SDK_INT;
+        AccessibilityNodeInfo accessibilityNodeInfo = this.f36228a;
+        if (i3 >= 26) {
+            accessibilityNodeInfo.setHintText(str);
+        } else {
+            accessibilityNodeInfo.getExtras().putCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.HINT_TEXT_KEY", str);
+        }
+    }
+
+    public final void w(CharSequence charSequence) {
+        int i3 = Build.VERSION.SDK_INT;
+        AccessibilityNodeInfo accessibilityNodeInfo = this.f36228a;
+        if (i3 >= 28) {
+            accessibilityNodeInfo.setPaneTitle(charSequence);
+        } else {
+            accessibilityNodeInfo.getExtras().putCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.PANE_TITLE_KEY", charSequence);
+        }
+    }
+
+    public final void x(String str) {
+        this.f36228a.getExtras().putCharSequence("AccessibilityNodeInfo.roleDescription", str);
+    }
+
+    public final void y(boolean z10) {
+        if (Build.VERSION.SDK_INT >= 28) {
+            this.f36228a.setScreenReaderFocusable(z10);
+        } else {
+            m(1, z10);
+        }
+    }
+
+    public final void z(boolean z10) {
+        this.f36228a.setScrollable(z10);
+    }
+}

@@ -1,0 +1,160 @@
+{
+  "localDevice": [
+    {
+      "productName": "UGREEN HiTune S5",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s5"
+    },
+    {
+      "productName": "UGREEN HiTune Max5c",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_max5c"
+    },
+    {
+      "productName": "UGREEN HiTune Max5",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_max5"
+    },
+    {
+      "productName": "UGREEN HiTune T3 Pro",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_t3_pro"
+    },
+    {
+      "productName": "UGREEN HiTune T6",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_t6"
+    },
+    {
+      "productName": "UGREEN HiTune T6s",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_t6"
+    },
+    {
+      "productName": "UGREEN HiTune H6 Pro",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_h6_pro"
+    },
+    {
+      "productName": "UGREEN HiTune H5",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_h5"
+    },
+    {
+      "productName": "UGREEN HiTune P3",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_p3"
+    },
+    {
+      "productName": "UGREEN HiTune Max2",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_max2"
+    },
+    {
+      "productName": "UGREEN Studio Max2",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_max2"
+    },
+    {
+      "productName": "UGREEN HiTune T6 Magic",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_t6_magic"
+    },
+    {
+      "productName": "UGREEN EchoBuds Magic",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_t6_magic"
+    },
+    {
+      "productName": "UGREEN HiTune S6 Magic",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s6_magic"
+    },
+    {
+      "productName": "UGREEN ClipBuds Magic",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s6_magic"
+    },
+    {
+      "productName": "UGREEN HiTune Max6",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_max6"
+    },
+    {
+      "productName": "UGREEN Studio Pro",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_max6"
+    },
+    {
+      "productName": "UGREEN HiTune H6 Pro+",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_h6_pro"
+    },
+    {
+      "productName": "UGREEN LightBuds Pro",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_h6_pro"
+    },
+    {
+      "productName": "UGREEN HiTune S8",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s8"
+    },
+    {
+      "productName": "UGREEN HiTune S7",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s7"
+    },
+    {
+      "productName": "UGREEN FitBuds",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s7"
+    },
+    {
+      "productName": "UGREEN HiTune H5 Pro",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_h5_pro"
+    },
+    {
+      "productName": "UGREEN LightBuds",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_h5_pro"
+    },
+    {
+      "productName": "UGREEN ClipBuds",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s3"
+    },
+    {
+      "productName": "UGREEN HiTune A3",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_list_a3"
+    },
+    {
+      "productName": "UGREEN Dots",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_list_a3"
+    },
+    {
+      "productName": "UGREEN Retro3",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_list_retro3"
+    },
+    {
+      "productName": "UGREEN Studio Plus",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_list_retro3"
+    },
+    {
+      "productName": "UGREEN HiTune H6 Magic",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_h6_magic"
+    },
+    {
+      "productName": "UGREEN LightBuds Magic",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_h6_magic"
+    },
+    {
+      "productName": "UGREEN ClipBuds Pro",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s8"
+    },
+    {
+      "productName": "UGREEN HiTune S3 Pro",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s3"
+    },
+    {
+      "productName": "UGREEN G3 Air",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_g3"
+    },
+    {
+      "productName": "UGREEN HiTune S7 Air",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s7"
+    },
+    {
+      "productName": "UGREEN HiTune S6 Pro",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s6_pro"
+    },
+    {
+      "productName": "UGREEN Demo",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_s7"
+    },
+    {
+      "productName": "UGREEN HiTune X8",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_x8"
+    },
+    {
+      "productName": "UGREEN HiTune T8",
+      "image": "android.resource://com.ugreen.iot/mipmap/earbuds_t8"
+    }
+  ]
+}

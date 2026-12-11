@@ -1,0 +1,46 @@
+package com.jieli.jl_rcsp.model.command;
+
+import com.jieli.jl_rcsp.model.base.BaseParameter;
+import com.jieli.jl_rcsp.model.base.CommandWithParamAndResponse;
+import com.jieli.jl_rcsp.model.base.CommonResponse;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes3.dex */
+public class NotifyPrepareEnvCmd extends CommandWithParamAndResponse<Param, CommonResponse> {
+    public static final byte ENV_DELETE_FILE = 1;
+    public static final byte ENV_FORMAT_DEVICE = 2;
+    public static final byte ENV_TRANSFER_LARGE_FILE = 0;
+
+    /* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+    public static class NotifyPrepareTransferLargeFileParam extends Param {
+        public NotifyPrepareTransferLargeFileParam() {
+            super((byte) 0);
+        }
+    }
+
+    /* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+    public static class Param extends BaseParameter {
+        private byte env;
+
+        public Param(byte b10) {
+            this.env = b10;
+        }
+
+        public byte getEnv() {
+            return this.env;
+        }
+
+        @Override // com.jieli.jl_rcsp.model.base.BaseParameter, com.jieli.jl_rcsp.interfaces.cmd.IParamBase
+        public byte[] getParamData() {
+            return new byte[]{this.env};
+        }
+
+        public void setEnv(byte b10) {
+            this.env = b10;
+        }
+    }
+
+    public NotifyPrepareEnvCmd(Param param) {
+        super(33, "NotifyPrepareEnvCmd", param);
+    }
+}

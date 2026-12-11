@@ -1,0 +1,510 @@
+{
+  "moduleId": "earbuds",
+  "version": "0.0.1",
+  "rnVersion": "0.81.1",
+  "moduleName": "earbuds",
+  "platform": "android",
+  "createdAt": "2025-11-13T10:29:48.298Z",
+  "bundle": {
+    "file": "earbuds.bundle",
+    "size": 3190158,
+    "sha256": "c108fe9ab618baa53f1efe300d20eb40718f5d64f1b8cb0032ba3152d437d43c"
+  },
+  "assets": [
+    {
+      "file": "assets/drawable-mdpi/node_modules_reactnavigation_elements_lib_module_assets_backicon.png",
+      "size": 100,
+      "sha256": "8b61a4c7ef70dc92753f0494976482f66fd4150ec23dfc772ab65e10373afa55"
+    },
+    {
+      "file": "assets/drawable-mdpi/node_modules_reactnavigation_elements_lib_module_assets_backiconmask.png",
+      "size": 653,
+      "sha256": "9adb8c5efca932e2b732b293da813bd2e31952263056bce9e2517fec0f0b6a76"
+    },
+    {
+      "file": "assets/drawable-mdpi/node_modules_reactnavigation_elements_lib_module_assets_clearicon.png",
+      "size": 220,
+      "sha256": "d03a5cd7a66ef10c5147916f9d5878b2d0a0a5ad46f405a31cd9967efaa55afd"
+    },
+    {
+      "file": "assets/drawable-mdpi/node_modules_reactnavigation_elements_lib_module_assets_closeicon.png",
+      "size": 141,
+      "sha256": "b1bc1810ca23e2c38cd76971c43591d726161061240d8b792b05757196ddb528"
+    },
+    {
+      "file": "assets/drawable-mdpi/node_modules_reactnavigation_elements_lib_module_assets_searchicon.png",
+      "size": 258,
+      "sha256": "ba722fb24bff0a4c52e656cdf205deac5c5df85e5bae2bf6d30713bd50c6d5f7"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_common_ancoff.png",
+      "size": 9204,
+      "sha256": "73d674de6e676dd508f422c09f1e46d27ac8f366cb8747882d35a4c1ca0adc46"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_common_ancon.png",
+      "size": 8363,
+      "sha256": "885257261f0d98db7067db876891e84632ad624dae742131d5e15045de7ccfa4"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_common_chargingcase.png",
+      "size": 713,
+      "sha256": "b17c32b3552638809b108cc8e381cc8504a15b567e8f8a6008b31319f602db3c"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_common_earleft.png",
+      "size": 781,
+      "sha256": "e171669005c44140e7a812b832dfd254b8a4d895ebb8b4465cd9352e0bd1d3c0"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_common_earlefthighlight.png",
+      "size": 1629,
+      "sha256": "74af22ad034b91690c5ef301f5a63d98053292f420782a0f82e6f3f7723f8c01"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_common_earright.png",
+      "size": 1381,
+      "sha256": "60303df5409073bd1c5c28516ed56da1cffb58451e4bf5aa5a4822fa91ac7b03"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_common_earrighthighlight.png",
+      "size": 2449,
+      "sha256": "dd46771d642ff6a22f0e2e99855956bb964cce243886f1d60a32459f5002ad34"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_common_transparency.png",
+      "size": 8357,
+      "sha256": "5da4284fbb34ef27d1c3ba1ee50f790478a50af775385c557ed54bb8970ddfb8"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_a3.png",
+      "size": 214767,
+      "sha256": "1adeb76912382b56297bc28febf5f9f1262159c5bf9e8574548cf46e585e742e"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_g3_air.png",
+      "size": 147588,
+      "sha256": "649ec28c253acf20d44c7ec709a6f33c0536a3d6890005c9e9f331d6356236cc"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_h5.png",
+      "size": 55676,
+      "sha256": "5640ac93d5ae571ac6a21e69c1e5c374770bffd92d98cf631a36bce6e160bd2a"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_h5_pro.png",
+      "size": 251983,
+      "sha256": "97518472b45e10caff4ceddafd74991f9542c06626d5d06cb233becbe493679c"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_h6pro.png",
+      "size": 88549,
+      "sha256": "59f3a519c203a5b86b2959d15d125f7fee1f421f7821babd39be1d2eb1ea91ac"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_h6_magic.png",
+      "size": 234807,
+      "sha256": "6304cc468686c798b260e34986ad7691117bc42a25246bd5939b931227abfb75"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_max2.png",
+      "size": 76684,
+      "sha256": "59b0465582528844838106cdfd468b740e86ec395ef2eb99b2e1cb1bc36425e2"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_max5.png",
+      "size": 228209,
+      "sha256": "53699d667443185883774d8c8ed48a040c595fd112e878e4607c837c39dddcec"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_max5c.png",
+      "size": 77755,
+      "sha256": "7efb2aef3ae4bbc2836c60b9ebedeb2e5f24fa1f9bda34d1a961320cbbd7b4e3"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_max6.png",
+      "size": 249005,
+      "sha256": "2aa9106dd91a36f8fed54a60e02d2fb67ba4d7bbca166fd34c9ada190f830b60"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_p3.png",
+      "size": 68611,
+      "sha256": "7ec96b0f6a3cba4506bff10b4f7bf2689879344ec824fe00371ac3e33858b5f8"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_retro3.png",
+      "size": 242881,
+      "sha256": "f66d38079465c2a20539f2405440a1d9031b3fe490e6ab8614e80521d23dc0b8"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_s3_pro.png",
+      "size": 397524,
+      "sha256": "b13b4c6161dc99edd6c7570cac74ca6279061251a84e843455a4ef7a3b7f5af2"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_s5.png",
+      "size": 262114,
+      "sha256": "c06d90a23f3ee2f73d526892c824c463539b69ece463e9632243fbd35c994dba"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_s6_magic.png",
+      "size": 228638,
+      "sha256": "663946548e18289779a51c496cb08f8cf4d1d16e81d286b44a624070bffba89e"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_s7.png",
+      "size": 334771,
+      "sha256": "da6865dea043f1ba3b9775fd347a3e14845fcea057b06485071799bd8e8c9e3a"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_s8.png",
+      "size": 297749,
+      "sha256": "231618d1e15873c56e0530b4e246fae1070f63976b20da0cfbb650203040a2cc"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_t3pro.png",
+      "size": 250521,
+      "sha256": "1378d8b1ed11bc48809afb3a92e4c3704c2ff3eee6d093302a24514666068db8"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_t6.png",
+      "size": 76499,
+      "sha256": "0daa29bf0094c9128600a0e9ceafa34783cddbbc1f180718a2743b4635987286"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_devices_t6_magic.png",
+      "size": 265466,
+      "sha256": "605ea3117d78caa79ef82d55d120391bb9303ea0f68bfd70ab0ebd3a9d0f607a"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_eq_bass.png",
+      "size": 2669,
+      "sha256": "9cc44f710d58243546cf0c49c9e940f43832af9c109a56dc3bb3d3c735f60ecd"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_eq_classic.png",
+      "size": 1163,
+      "sha256": "7a30bb5590b86a14b07e525558cfb5b00caae5416bf9ef00bb3b1fe52c526f92"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_eq_electronic.png",
+      "size": 2347,
+      "sha256": "add364c838208b8ad83000f80b70a84cd46f100afeef7b3910ac8d835f7636b3"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_eq_folk.png",
+      "size": 3561,
+      "sha256": "ad8b7cb7e1cf7eedc8744853ad082704a801323b34cf959fb14b2091c1509eca"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_eq_jazz.png",
+      "size": 3507,
+      "sha256": "035dfc88fa719eb6241a7963aa31742a4417723da185d029fbcfd4476ceb1102"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_eq_pop.png",
+      "size": 1916,
+      "sha256": "917186a5d1e46ee1473d91da071b6f45dd37f319211df6479a8635bc0154f946"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_eq_rock.png",
+      "size": 3980,
+      "sha256": "6f4e4a425c8cff8f60b686d2f492b89b35883ba1ac172c5103799ce2cf9467fc"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_eq_treble.png",
+      "size": 2649,
+      "sha256": "5a5c5ffd275849a4e3123809b31739bde8046b762e429b9b085b4ea2289dc48a"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_a3_l.png",
+      "size": 95387,
+      "sha256": "6564002dfa76f07ec7c6b1206dba49f96cd99047ee5fb29d3c38e6e5dcefe2cb"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_a3_r.png",
+      "size": 95529,
+      "sha256": "593f34775aa6cc30beb89a98c44ab68b4ec8f0891ded25e612a2d77169044d97"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_animation_ring1.png",
+      "size": 27105,
+      "sha256": "0ce966f7dc4dd4e8aeccc301a6963ade847f4496bbc541a61e54c1e8f8225696"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_animation_ring2.png",
+      "size": 29063,
+      "sha256": "7a213bae5ea376ce33638266e3132c72b3b957b9a5c93c72e4ff3ad7ae89ffe0"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_animation_ring3.png",
+      "size": 33080,
+      "sha256": "0fbef5c8a22766d6daeb84c175eff874e113e630c9e73abc87b0b16c24f45596"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_h5pro_l.png",
+      "size": 83403,
+      "sha256": "4f097f67156961e2a599d6fe85436f7a90bc27925310effdee20a0a68b66b544"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_h5pro_r.png",
+      "size": 78347,
+      "sha256": "671ee1085a9d20a48e9e6d5f2c728ae2492431fa68e8b2b962402e2d6a6ac8f4"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_h5_l.png",
+      "size": 90107,
+      "sha256": "ca7c5059b0117b230ac02b9f29d74335b36736b58cd4f7390928786fd7cf7c3f"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_h5_r.png",
+      "size": 90708,
+      "sha256": "9b83bb6202003b97b3b9a7236c58b8899e63fb04be11149b1531366c72b5a364"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_h6m_l.png",
+      "size": 57092,
+      "sha256": "1a2199b09c21f8ae38b2fa5e1dd60827cc2d9d411e036d18daa46c4e85dbcc5d"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_h6m_r.png",
+      "size": 55418,
+      "sha256": "2070f2fe9f7b126d9d67180d645ba2f0ea0ea069bcd962ae0e61fea63384c782"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_h6pro_l.png",
+      "size": 48391,
+      "sha256": "20dc1d0b907a1a6706a7a81ad428d1468cd2320fa35e3c5b19f9e31466b5a766"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_h6pro_r.png",
+      "size": 47957,
+      "sha256": "cc3aeb62809575592ac9022685472873350fbddd7fa29d8ee95a56c4aaa58e3e"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_p3_l.png",
+      "size": 67891,
+      "sha256": "dd2cbf0a2a6a76535185045b9ece31ad01948d0eebb27c2f710e825aa52429a5"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_p3_r.png",
+      "size": 19548,
+      "sha256": "cd39d0285c02b2159eeb7409d18ad08c4faef7ca43115906bd403b6214f3ad6c"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s3_pro_l.png",
+      "size": 61861,
+      "sha256": "19a32ddf26e906e0551bc0d2820a0e0a14071de9c624f6822cce86a4e606fafe"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s3_pro_r.png",
+      "size": 62883,
+      "sha256": "4a309cf0612ec0510e58e02cd53144f405cad6df4a241e262ea3b7993b742b5d"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s5_l.png",
+      "size": 132726,
+      "sha256": "3965d6051e69510e4a1008d057774a7939772415a5b18954c54224edae38b423"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s5_r.png",
+      "size": 130189,
+      "sha256": "4c2eaa9053f9bf720426e7224c39451b5e8903f40605ed58b54e67e864b5a4a5"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s6m_l.png",
+      "size": 53765,
+      "sha256": "103125e0c8d524bbb2ae54df46c9757af10984644e5ce90c11db51d25f9cccce"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s6m_r.png",
+      "size": 54215,
+      "sha256": "41cb7bddcba0a1ab869e3b999fcb4a6fe9445b70817362443768556c84c0b4d9"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s7_l.png",
+      "size": 198678,
+      "sha256": "7ef704ac3e82cb8c7e9e9cb38d52e752bef49ce951bc62815865bd029407de10"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s7_r.png",
+      "size": 213152,
+      "sha256": "c71749133e36049173405b66d3757124a2f4a2fd15d4664b51f30ec8d2d0789b"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s8_l.png",
+      "size": 246879,
+      "sha256": "a10151d41b0396583b21658c16a9f7b101116f12eafde94964e346694d34ac82"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_s8_r.png",
+      "size": 247302,
+      "sha256": "0d56c0a3d126ca21ea2b9d7d760e61b027d082af6051aef196b3267d71ff09a6"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_t3pro_l.png",
+      "size": 91065,
+      "sha256": "c62c82521739dea8bec49b965c86f4ff32c04c8d01450645510dc198d19c0931"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_t3pro_r.png",
+      "size": 92188,
+      "sha256": "b6da52570aa3d821194a1c82dbbf158dca1c09ff315cd1a47ad4f7e52d3aa427"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_t6m_l.png",
+      "size": 57274,
+      "sha256": "5c05db9576c62dc3977070892031e88dec5673119a9d1928f2d97766591464b4"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_t6m_r.png",
+      "size": 57832,
+      "sha256": "f08d661626a30335db2187fa750a3dd1b78214c99a97898580dcb8bc540a28a6"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_t6s_l.png",
+      "size": 105680,
+      "sha256": "7e8930584177528cb1bd937a567637da532caa76564c6d1b794f114c6dedd694"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_t6s_r.png",
+      "size": 105522,
+      "sha256": "3e6e138231d0ec05be0fea15070707c00bff55d1f909f93768470ae0c65edc46"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_t6_l.png",
+      "size": 105680,
+      "sha256": "7e8930584177528cb1bd937a567637da532caa76564c6d1b794f114c6dedd694"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_earbuds_find_t6_r.png",
+      "size": 105522,
+      "sha256": "3e6e138231d0ec05be0fea15070707c00bff55d1f909f93768470ae0c65edc46"
+    },
+    {
+      "file": "assets/drawable-mdpi/src_assets_images_version.png",
+      "size": 2232,
+      "sha256": "f478b44fce5f618599402eb7e5e09f497919120a035f037ff03eb98bfad51bae"
+    },
+    {
+      "file": "assets/drawable-xhdpi/node_modules_reactnavigation_elements_lib_module_assets_backicon.png",
+      "size": 134,
+      "sha256": "906666dd689346ada232ce3689adef907b4257fa1b593f03638d2b9497f64884"
+    },
+    {
+      "file": "assets/drawable-xhdpi/node_modules_reactnavigation_elements_lib_module_assets_clearicon.png",
+      "size": 334,
+      "sha256": "ab5613d2ce70fa67c5926e831353664945199fc195fa6fe76c5fe3cec452e31a"
+    },
+    {
+      "file": "assets/drawable-xhdpi/node_modules_reactnavigation_elements_lib_module_assets_closeicon.png",
+      "size": 201,
+      "sha256": "cbdf9213e55f65c48d076acd8423b7c9aee4f1b81101ff6c95a38c4cd8a86461"
+    },
+    {
+      "file": "assets/drawable-xhdpi/node_modules_reactnavigation_elements_lib_module_assets_searchicon.png",
+      "size": 483,
+      "sha256": "5300f50be3659d17d8cee868ec4e6c0d3f4e89944fd5899d3c20f6a767a045f5"
+    },
+    {
+      "file": "assets/drawable-xxhdpi/node_modules_reactnavigation_elements_lib_module_assets_backicon.png",
+      "size": 167,
+      "sha256": "ffa7ee45b76405ba73921495008f7d68c9de6395f4b6941db063465f6e382320"
+    },
+    {
+      "file": "assets/drawable-xxhdpi/node_modules_reactnavigation_elements_lib_module_assets_clearicon.png",
+      "size": 502,
+      "sha256": "c4e54e6a0a7de636aa153378fbc62ea4a41695bfedf807f90df7b18ffd733f67"
+    },
+    {
+      "file": "assets/drawable-xxhdpi/node_modules_reactnavigation_elements_lib_module_assets_closeicon.png",
+      "size": 266,
+      "sha256": "d05c9d30d79f45a78e5585a2e7ec67c6a06a883dd9137e1d5059e8c87b33ce76"
+    },
+    {
+      "file": "assets/drawable-xxhdpi/node_modules_reactnavigation_elements_lib_module_assets_searchicon.png",
+      "size": 728,
+      "sha256": "6c8f11bfd1c7e22769dc135c16ecd0e053bb55554da88b9611d9cf71d12136f1"
+    },
+    {
+      "file": "assets/drawable-xxxhdpi/node_modules_reactnavigation_elements_lib_module_assets_backicon.png",
+      "size": 207,
+      "sha256": "84cf5eb3b20250f69e0e4733beb4da5f417f0682892a5ad1b5e62570753c21b1"
+    },
+    {
+      "file": "assets/drawable-xxxhdpi/node_modules_reactnavigation_elements_lib_module_assets_clearicon.png",
+      "size": 645,
+      "sha256": "c86bb485eee687e06c500fc4234f51a6784b4530c2ae11d0c76481110bce3105"
+    },
+    {
+      "file": "assets/drawable-xxxhdpi/node_modules_reactnavigation_elements_lib_module_assets_closeicon.png",
+      "size": 332,
+      "sha256": "2325c53a73e54c438cbbc60dffdd8b513d471ba42e2f56713ef404b95e0ca1fc"
+    },
+    {
+      "file": "assets/drawable-xxxhdpi/node_modules_reactnavigation_elements_lib_module_assets_searchicon.png",
+      "size": 928,
+      "sha256": "5d075e0c287c4f4441b5b5c8fc7ea5cd27c11bb617ecea09755955bcb1889083"
+    }
+  ],
+  "nativeDependencies": {
+    "count": 11,
+    "items": [
+      {
+        "name": "@react-native-clipboard/clipboard",
+        "version": "1.16.3",
+        "description": "剪贴板访问"
+      },
+      {
+        "name": "@react-native-community/blur",
+        "version": "4.4.1",
+        "description": "模糊效果"
+      },
+      {
+        "name": "react-native-gesture-handler",
+        "version": "2.29.1",
+        "description": "手势处理"
+      },
+      {
+        "name": "react-native-linear-gradient",
+        "version": "2.8.3",
+        "description": "线性渐变组件"
+      },
+      {
+        "name": "react-native-localize",
+        "version": "3.6.0",
+        "description": "国际化本地化"
+      },
+      {
+        "name": "react-native-mmkv",
+        "version": "3.3.3",
+        "description": "高性能键值存储"
+      },
+      {
+        "name": "react-native-reanimated",
+        "version": "4.1.5",
+        "description": "高性能动画"
+      },
+      {
+        "name": "react-native-safe-area-context",
+        "version": "5.6.2",
+        "description": "安全区域"
+      },
+      {
+        "name": "react-native-screens",
+        "version": "4.18.0",
+        "description": "原生导航优化"
+      },
+      {
+        "name": "react-native-svg",
+        "version": "15.14.0",
+        "description": "SVG 渲染"
+      },
+      {
+        "name": "react-native-worklets",
+        "version": "0.6.1",
+        "description": "JS 线程优化"
+      }
+    ]
+  }
+}

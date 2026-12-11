@@ -1,0 +1,35 @@
+package io.netty.handler.ssl;
+
+import io.netty.util.internal.ObjectUtil;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes5.dex */
+@Deprecated
+public final class OpenSslDefaultApplicationProtocolNegotiator implements OpenSslApplicationProtocolNegotiator {
+    private final ApplicationProtocolConfig config;
+
+    public OpenSslDefaultApplicationProtocolNegotiator(ApplicationProtocolConfig applicationProtocolConfig) {
+        this.config = (ApplicationProtocolConfig) ObjectUtil.checkNotNull(applicationProtocolConfig, "config");
+    }
+
+    @Override // io.netty.handler.ssl.OpenSslApplicationProtocolNegotiator
+    public ApplicationProtocolConfig.Protocol protocol() {
+        return this.config.protocol();
+    }
+
+    @Override // io.netty.handler.ssl.ApplicationProtocolNegotiator
+    public List<String> protocols() {
+        return this.config.supportedProtocols();
+    }
+
+    @Override // io.netty.handler.ssl.OpenSslApplicationProtocolNegotiator
+    public ApplicationProtocolConfig.SelectedListenerFailureBehavior selectedListenerFailureBehavior() {
+        return this.config.selectedListenerFailureBehavior();
+    }
+
+    @Override // io.netty.handler.ssl.OpenSslApplicationProtocolNegotiator
+    public ApplicationProtocolConfig.SelectorFailureBehavior selectorFailureBehavior() {
+        return this.config.selectorFailureBehavior();
+    }
+}

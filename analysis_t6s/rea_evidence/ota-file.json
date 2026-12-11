@@ -1,0 +1,130 @@
+{
+  "evidence_id": "ev_3d4ef9eeba5ed90e6924ac18881cb92ead1b80380f52f3cfc3b57e944b6974c7",
+  "subject": {
+    "name": "绿联声学_2.5.2.924.apk",
+    "digest": {
+      "sha256": "f4c62fa7053e7568870960368f5f10f038407ffdb8d0e4a7c39a8b01ff2f59df"
+    },
+    "local_path": "E:\\绿联\\绿联声学_2.5.2.924.apk",
+    "format": "apk",
+    "architecture": null
+  },
+  "provider": {
+    "id": "jadx",
+    "name": "JADX headless",
+    "version": "0.7.1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_android_method",
+  "parameters": {
+    "path": "E:\\绿联\\绿联声学_2.5.2.924.apk",
+    "class_name": "com.ugreen.webview.refactor.OtaUpdateController",
+    "method_name": "generateOtaFile"
+  },
+  "raw_result": {
+    "server": {
+      "name": "rea-jadx-bridge",
+      "version": "7"
+    },
+    "bridge_sha256": "e5044a8312dd0731f53af3f095508b3e5cff54df6b971c95d4305e2f39b4fa30",
+    "jar_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+    "loaded": {
+      "state": "LOADED",
+      "apk_path": "C:\\Users\\x1767\\AppData\\Local\\Temp\\rea-android-2427bf34a9b7990281871eb3da635564\\target.apk",
+      "class_count": 25262,
+      "resource_count": 4726,
+      "threads": 1,
+      "resources": "full"
+    },
+    "calls": [
+      {
+        "operation": "rea_jvm_status",
+        "input": {},
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"engine_reported_version\":\"0.7.1\",\"available_processors\":14,\"java_version\":\"17.0.14\",\"max_heap_bytes\":8443133952,\"metadata_scope\":\"parsed_members\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "operation": "get_class_summary",
+        "input": {
+          "class_name": "com.ugreen.webview.refactor.OtaUpdateController"
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"methods\":[{\"is_constructor\":true,\"name\":\"\\u003cinit\\u003e\",\"def_pos\":0,\"signature\":\"\\u003cinit\\u003e(android.app.Activity, kotlinx.coroutines.B, com.ugreen.webview.WebRepository, kotlin.jvm.functions.Function1, com.ugreen.webview.refactor.WebLogService, dc.o): void\",\"dex_descriptor\":\"(Landroid/app/Activity;Lkotlinx/coroutines/B;Lcom/ugreen/webview/WebRepository;Lkotlin/jvm/functions/Function1;Lcom/ugreen/webview/refactor/WebLogService;Ldc/o;)V\"},{\"is_constructor\":false,\"name\":\"a\",\"def_pos\":0,\"signature\":\"a(com.ugreen.webview.refactor.OtaUpdateController, com.ugreen.webview.ArgBean, java.io.File): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;Lcom/ugreen/webview/ArgBean;Ljava/io/File;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"access$getActivity$p\",\"def_pos\":0,\"signature\":\"access$getActivity$p(com.ugreen.webview.refactor.OtaUpdateController): android.app.Activity\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;)Landroid/app/Activity;\"},{\"is_constructor\":false,\"name\":\"access$getDownloader\",\"def_pos\":0,\"signature\":\"access$getDownloader(com.ugreen.webview.refactor.OtaUpdateController): com.ugreen.net.f\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;)Lcom/ugreen/net/f;\"},{\"is_constructor\":false,\"name\":\"access$getLog$p\",\"def_pos\":0,\"signature\":\"access$getLog$p(com.ugreen.webview.refactor.OtaUpdateController): com.ugreen.webview.refactor.WebLogService\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;)Lcom/ugreen/webview/refactor/WebLogService;\"},{\"is_constructor\":false,\"name\":\"access$getOtaStateCallback$p\",\"def_pos\":0,\"signature\":\"access$getOtaStateCallback$p(com.ugreen.webview.refactor.OtaUpdateController): kotlin.jvm.functions.Function1\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;)Lkotlin/jvm/functions/Function1;\"},{\"is_constructor\":false,\"name\":\"access$getRepository$p\",\"def_pos\":0,\"signature\":\"access$getRepository$p(com.ugreen.webview.refactor.OtaUpdateController): com.ugreen.webview.WebRepository\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;)Lcom/ugreen/webview/WebRepository;\"},{\"is_constructor\":false,\"name\":\"access$setCaseotaUrl$p\",\"def_pos\":0,\"signature\":\"access$setCaseotaUrl$p(com.ugreen.webview.refactor.OtaUpdateController, java.lang.String): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;Ljava/lang/String;)V\"},{\"is_constructor\":false,\"name\":\"access$setOtaMd5$p\",\"def_pos\":0,\"signature\":\"access$setOtaMd5$p(com.ugreen.webview.refactor.OtaUpdateController, java.lang.String): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;Ljava/lang/String;)V\"},{\"is_constructor\":false,\"name\":\"access$setOtaPath$p\",\"def_pos\":0,\"signature\":\"access$setOtaPath$p(com.ugreen.webview.refactor.OtaUpdateController, java.lang.String): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;Ljava/lang/String;)V\"},{\"is_constructor\":false,\"name\":\"b\",\"def_pos\":0,\"signature\":\"b(com.ugreen.webview.refactor.OtaUpdateController): com.ugreen.net.f\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;)Lcom/ugreen/net/f;\"},{\"is_constructor\":false,\"name\":\"c\",\"def_pos\":0,\"signature\":\"c(java.io.File): kotlin.m\",\"dex_descriptor\":\"(Ljava/io/File;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"dispatchEarphone\",\"def_pos\":0,\"signature\":\"dispatchEarphone(com.ugreen.webview.ArgBean, kotlin.jvm.functions.Function1): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/ArgBean;Lkotlin/jvm/functions/Function1;)V\"},{\"is_constructor\":false,\"name\":\"downloadEar\",\"def_pos\":0,\"signature\":\"downloadEar(java.lang.String, java.io.File, java.lang.String, kotlin.jvm.functions.Function1, dc.a): void\",\"dex_descriptor\":\"(Ljava/lang/String;Ljava/io/File;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Ldc/a;)V\"},{\"is_constructor\":false,\"name\":\"downloader_delegate$lambda$0\",\"def_pos\":0,\"signature\":\"downloader_delegate$lambda$0(com.ugreen.webview.refactor.OtaUpdateController): com.ugreen.net.f\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;)Lcom/ugreen/net/f;\"},{\"is_constructor\":false,\"name\":\"generateOtaFile\",\"def_pos\":0,\"signature\":\"generateOtaFile(android.content.Context, java.lang.String, int, long): java.io.File\",\"dex_descriptor\":\"(Landroid/content/Context;Ljava/lang/String;IJ)Ljava/io/File;\"},{\"is_constructor\":false,\"name\":\"getDownloader\",\"def_pos\":0,\"signature\":\"getDownloader(): com.ugreen.net.f\",\"dex_descriptor\":\"()Lcom/ugreen/net/f;\"},{\"is_constructor\":false,\"name\":\"getOtaInfo\",\"def_pos\":0,\"signature\":\"getOtaInfo(com.ugreen.webview.ArgBean, kotlin.jvm.functions.Function1): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/ArgBean;Lkotlin/jvm/functions/Function1;)V\"},{\"is_constructor\":false,\"name\":\"startCaseDownloadAndOta\",\"def_pos\":0,\"signature\":\"startCaseDownloadAndOta(java.lang.String, com.ugreen.webview.ArgBean): void\",\"dex_descriptor\":\"(Ljava/lang/String;Lcom/ugreen/webview/ArgBean;)V\"},{\"is_constructor\":false,\"name\":\"startCaseDownloadAndOta$lambda$6\",\"def_pos\":0,\"signature\":\"startCaseDownloadAndOta$lambda$6(com.ugreen.webview.refactor.OtaUpdateController, com.ugreen.webview.ArgBean, java.io.File): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/OtaUpdateController;Lcom/ugreen/webview/ArgBean;Ljava/io/File;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"startCaseDownloadAndOta$lambda$7\",\"def_pos\":0,\"signature\":\"startCaseDownloadAndOta$lambda$7(java.io.File): kotlin.m\",\"dex_descriptor\":\"(Ljava/io/File;)Lkotlin/m;\"}],\"fields\":[{\"def_pos\":0,\"type\":\"android.app.Activity\",\"name\":\"activity\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"caseotaUrl\"},{\"def_pos\":0,\"type\":\"kotlin.Lazy\",\"name\":\"downloader$delegate\"},{\"def_pos\":0,\"type\":\"com.ugreen.webview.refactor.WebLogService\",\"name\":\"log\"},{\"def_pos\":0,\"type\":\"dc.o\",\"name\":\"onEarphoneStart\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"otaMd5\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"otaPath\"},{\"def_pos\":0,\"type\":\"kotlin.jvm.functions.Function1\",\"name\":\"otaStateCallback\"},{\"def_pos\":0,\"type\":\"com.ugreen.webview.WebRepository\",\"name\":\"repository\"},{\"def_pos\":0,\"type\":\"kotlinx.coroutines.B\",\"name\":\"scope\"}],\"raw_name\":\"com.ugreen.webview.refactor.OtaUpdateController\",\"method_count\":21,\"full_name\":\"com.ugreen.webview.refactor.OtaUpdateController\",\"field_count\":10,\"name\":\"OtaUpdateController\",\"inner_class_count\":2,\"inner_classes\":[\"com.ugreen.webview.refactor.OtaUpdateController.AnonymousClass1\",\"com.ugreen.webview.refactor.OtaUpdateController.AnonymousClass1\"]}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "operation": "get_method_body",
+        "input": {
+          "class_name": "com.ugreen.webview.refactor.OtaUpdateController",
+          "method_name": "generateOtaFile",
+          "overload_index": 0,
+          "smali_fallback": true
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"mode\":\"java\",\"class_name\":\"com.ugreen.webview.refactor.OtaUpdateController\",\"dex_descriptor\":\"(Landroid/content/Context;Ljava/lang/String;IJ)Ljava/io/File;\",\"overload_count\":1,\"method_name\":\"generateOtaFile\",\"overload_index\":0,\"full_name\":\"com.ugreen.webview.refactor.OtaUpdateController.generateOtaFile\",\"fell_back\":false,\"markers\":[],\"body\":\"    public final File generateOtaFile(Context ctx, String name, int versionCode, long fileSize) throws IOException {\\r\\n        kotlin.jvm.internal.h.g(ctx, \\\"ctx\\\");\\r\\n        kotlin.jvm.internal.h.g(name, \\\"name\\\");\\r\\n        File externalFilesDir \\u003d ctx.getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS);\\r\\n        if (externalFilesDir \\u003d\\u003d null) {\\r\\n            throw new IOException(\\\"外部存储不可用\\\");\\r\\n        }\\r\\n        File file \\u003d new File(externalFilesDir, \\\"otaPackages\\\");\\r\\n        if (!file.exists() \\u0026\\u0026 !file.mkdirs()) {\\r\\n            throw new IOException(D0.c.k(\\\"无法创建目录 \\\", file.getAbsolutePath()));\\r\\n        }\\r\\n        File file2 \\u003d new File(file, name + \\\"-\\\" + versionCode + \\\"-\\\" + fileSize);\\r\\n        File parentFile \\u003d file2.getParentFile();\\r\\n        if (parentFile \\u003d\\u003d null || parentFile.canWrite()) {\\r\\n            return file2;\\r\\n        }\\r\\n        throw new IOException(androidx.compose.foundation.text.o.C(\\\"目录 \\\", parentFile.getAbsolutePath(), \\\" 不可写\\\"));\\r\\n    }\"}"
+            }
+          ],
+          "isError": false
+        }
+      }
+    ]
+  },
+  "normalized_result": {
+    "engine": {
+      "name": "jadx-headless-mcp",
+      "version": "0.7.1",
+      "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+      "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+      "worker_count": 1,
+      "heap_limit_mib": 8052
+    },
+    "class_name": "com.ugreen.webview.refactor.OtaUpdateController",
+    "method": {
+      "name": "generateOtaFile",
+      "reported_signature": "generateOtaFile(android.content.Context, java.lang.String, int, long): java.io.File",
+      "overload_index": 0,
+      "is_constructor": false,
+      "dex_descriptor": "(Landroid/content/Context;Ljava/lang/String;IJ)Ljava/io/File;"
+    },
+    "overload_count": 1,
+    "representation": "java",
+    "body_status": "available",
+    "fell_back": false,
+    "markers": [],
+    "source": {
+      "status": "complete",
+      "text": "    public final File generateOtaFile(Context ctx, String name, int versionCode, long fileSize) throws IOException {\r\n        kotlin.jvm.internal.h.g(ctx, \"ctx\");\r\n        kotlin.jvm.internal.h.g(name, \"name\");\r\n        File externalFilesDir = ctx.getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS);\r\n        if (externalFilesDir == null) {\r\n            throw new IOException(\"外部存储不可用\");\r\n        }\r\n        File file = new File(externalFilesDir, \"otaPackages\");\r\n        if (!file.exists() && !file.mkdirs()) {\r\n            throw new IOException(D0.c.k(\"无法创建目录 \", file.getAbsolutePath()));\r\n        }\r\n        File file2 = new File(file, name + \"-\" + versionCode + \"-\" + fileSize);\r\n        File parentFile = file2.getParentFile();\r\n        if (parentFile == null || parentFile.canWrite()) {\r\n            return file2;\r\n        }\r\n        throw new IOException(androidx.compose.foundation.text.o.C(\"目录 \", parentFile.getAbsolutePath(), \" 不可写\"));\r\n    }",
+      "reported_total_bytes": null
+    }
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Static decompiler observations do not establish runtime behavior; the APK is never executed.",
+    "Method signatures use provider display types; DEX prototypes come from frozen JADX metadata. Display names may be aliases, and overload indices are local to this engine and artifact.",
+    "Class inventories use parsed metadata before code generation, including synthetic members that may be omitted from decompiled source. Source positions remain unknown.",
+    "Incoming reference totals count JADX using nodes. Direct invoke entries within a using method report raw DEX code-unit offsets and method indexes, but coverage is limited to those nodes and directly matched invokes; it does not establish every possible dynamic or reflective call site.",
+    "Manifest summaries are parsed once by REA's bridge from the exact root AndroidManifest.xml resource, using namespace-aware XML attributes; decoded XML is retained. APK signatures, split APKs, native libraries and Android runtime capture are not verified by this provider."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": []
+}

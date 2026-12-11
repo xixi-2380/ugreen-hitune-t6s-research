@@ -1,0 +1,374 @@
+package com.facebook.react.viewmanagers;
+
+import android.view.View;
+import com.facebook.react.bridge.ColorPropConverter;
+import com.facebook.react.bridge.DynamicFromObject;
+import com.facebook.react.bridge.ReadableArray;
+import com.facebook.react.uimanager.BaseViewManager;
+import com.facebook.react.uimanager.BaseViewManagerDelegate;
+import com.facebook.react.uimanager.LayoutShadowNode;
+import com.facebook.react.uimanager.ViewProps;
+import com.facebook.react.viewmanagers.RNSVGTextManagerInterface;
+import com.yalantis.ucrop.view.CropImageView;
+import io.netty.handler.codec.memcache.binary.BinaryMemcacheOpcodes;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes3.dex */
+public class RNSVGTextManagerDelegate<T extends View, U extends BaseViewManager<T, ? extends LayoutShadowNode> & RNSVGTextManagerInterface<T>> extends BaseViewManagerDelegate<T, U> {
+    /* JADX WARN: Incorrect types in method signature: (TU;)V */
+    public RNSVGTextManagerDelegate(BaseViewManager baseViewManager) {
+        super(baseViewManager);
+    }
+
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+    @Override // com.facebook.react.uimanager.BaseViewManagerDelegate, com.facebook.react.uimanager.ViewManagerDelegate
+    /* JADX INFO: renamed from: setProperty */
+    public void kotlinCompat$setProperty(T t3, String str, Object obj) {
+        str.getClass();
+        byte b10 = -1;
+        switch (str.hashCode()) {
+            case -1603134955:
+                if (str.equals("lengthAdjust")) {
+                    b10 = 0;
+                }
+                break;
+            case -1274492040:
+                if (str.equals(ViewProps.FILTER)) {
+                    b10 = 1;
+                }
+                break;
+            case -1267206133:
+                if (str.equals(ViewProps.OPACITY)) {
+                    b10 = 2;
+                }
+                break;
+            case -1171891896:
+                if (str.equals("alignmentBaseline")) {
+                    b10 = 3;
+                }
+                break;
+            case -1139902161:
+                if (str.equals("verticalAlign")) {
+                    b10 = 4;
+                }
+                break;
+            case -1081239615:
+                if (str.equals("matrix")) {
+                    b10 = 5;
+                }
+                break;
+            case -993894751:
+                if (str.equals("propList")) {
+                    b10 = 6;
+                }
+                break;
+            case -933864895:
+                if (str.equals("markerEnd")) {
+                    b10 = 7;
+                }
+                break;
+            case -933857362:
+                if (str.equals("markerMid")) {
+                    b10 = 8;
+                }
+                break;
+            case -925180581:
+                if (str.equals("rotate")) {
+                    b10 = 9;
+                }
+                break;
+            case -891980232:
+                if (str.equals("stroke")) {
+                    b10 = 10;
+                }
+                break;
+            case -734428249:
+                if (str.equals(ViewProps.FONT_WEIGHT)) {
+                    b10 = 11;
+                }
+                break;
+            case -729118945:
+                if (str.equals("fillRule")) {
+                    b10 = 12;
+                }
+                break;
+            case -416535885:
+                if (str.equals("strokeOpacity")) {
+                    b10 = 13;
+                }
+                break;
+            case -293492298:
+                if (str.equals(ViewProps.POINTER_EVENTS)) {
+                    b10 = 14;
+                }
+                break;
+            case -53677816:
+                if (str.equals("fillOpacity")) {
+                    b10 = 15;
+                }
+                break;
+            case -44578051:
+                if (str.equals("strokeDashoffset")) {
+                    b10 = 16;
+                }
+                break;
+            case 120:
+                if (str.equals("x")) {
+                    b10 = 17;
+                }
+                break;
+            case 121:
+                if (str.equals("y")) {
+                    b10 = 18;
+                }
+                break;
+            case 3220:
+                if (str.equals("dx")) {
+                    b10 = 19;
+                }
+                break;
+            case 3221:
+                if (str.equals("dy")) {
+                    b10 = 20;
+                }
+                break;
+            case 3143043:
+                if (str.equals("fill")) {
+                    b10 = 21;
+                }
+                break;
+            case 3148879:
+                if (str.equals("font")) {
+                    b10 = 22;
+                }
+                break;
+            case 3344108:
+                if (str.equals("mask")) {
+                    b10 = BinaryMemcacheOpcodes.QUITQ;
+                }
+                break;
+            case 3373707:
+                if (str.equals("name")) {
+                    b10 = BinaryMemcacheOpcodes.FLUSHQ;
+                }
+                break;
+            case 78845486:
+                if (str.equals("strokeMiterlimit")) {
+                    b10 = BinaryMemcacheOpcodes.APPENDQ;
+                }
+                break;
+            case 94842723:
+                if (str.equals(ViewProps.COLOR)) {
+                    b10 = BinaryMemcacheOpcodes.PREPENDQ;
+                }
+                break;
+            case 104482996:
+                if (str.equals("vectorEffect")) {
+                    b10 = 27;
+                }
+                break;
+            case 217109576:
+                if (str.equals("markerStart")) {
+                    b10 = BinaryMemcacheOpcodes.TOUCH;
+                }
+                break;
+            case 275888445:
+                if (str.equals("baselineShift")) {
+                    b10 = BinaryMemcacheOpcodes.GAT;
+                }
+                break;
+            case 365601008:
+                if (str.equals(ViewProps.FONT_SIZE)) {
+                    b10 = BinaryMemcacheOpcodes.GATQ;
+                }
+                break;
+            case 401643183:
+                if (str.equals("strokeDasharray")) {
+                    b10 = 31;
+                }
+                break;
+            case 778043962:
+                if (str.equals("inlineSize")) {
+                    b10 = 32;
+                }
+                break;
+            case 917656469:
+                if (str.equals("clipPath")) {
+                    b10 = 33;
+                }
+                break;
+            case 917735020:
+                if (str.equals("clipRule")) {
+                    b10 = 34;
+                }
+                break;
+            case 1027575302:
+                if (str.equals("strokeLinecap")) {
+                    b10 = BinaryMemcacheOpcodes.GATK;
+                }
+                break;
+            case 1637488243:
+                if (str.equals("textLength")) {
+                    b10 = BinaryMemcacheOpcodes.GATKQ;
+                }
+                break;
+            case 1671764162:
+                if (str.equals(ViewProps.DISPLAY)) {
+                    b10 = 37;
+                }
+                break;
+            case 1790285174:
+                if (str.equals("strokeLinejoin")) {
+                    b10 = 38;
+                }
+                break;
+            case 1847674614:
+                if (str.equals("responsible")) {
+                    b10 = 39;
+                }
+                break;
+            case 1924065902:
+                if (str.equals("strokeWidth")) {
+                    b10 = 40;
+                }
+                break;
+        }
+        float fFloatValue = CropImageView.DEFAULT_ASPECT_RATIO;
+        switch (b10) {
+            case 0:
+                ((RNSVGTextManagerInterface) this.mViewManager).setLengthAdjust(t3, obj != null ? (String) obj : null);
+                break;
+            case 1:
+                ((RNSVGTextManagerInterface) this.mViewManager).setFilter(t3, obj != null ? (String) obj : null);
+                break;
+            case 2:
+                this.mViewManager.setOpacity(t3, obj != null ? ((Double) obj).floatValue() : 1.0f);
+                break;
+            case 3:
+                ((RNSVGTextManagerInterface) this.mViewManager).setAlignmentBaseline(t3, obj != null ? (String) obj : null);
+                break;
+            case 4:
+                ((RNSVGTextManagerInterface) this.mViewManager).setVerticalAlign(t3, new DynamicFromObject(obj));
+                break;
+            case 5:
+                ((RNSVGTextManagerInterface) this.mViewManager).setMatrix(t3, (ReadableArray) obj);
+                break;
+            case 6:
+                ((RNSVGTextManagerInterface) this.mViewManager).setPropList(t3, (ReadableArray) obj);
+                break;
+            case 7:
+                ((RNSVGTextManagerInterface) this.mViewManager).setMarkerEnd(t3, obj != null ? (String) obj : null);
+                break;
+            case 8:
+                ((RNSVGTextManagerInterface) this.mViewManager).setMarkerMid(t3, obj != null ? (String) obj : null);
+                break;
+            case 9:
+                ((RNSVGTextManagerInterface) this.mViewManager).setRotate(t3, new DynamicFromObject(obj));
+                break;
+            case 10:
+                ((RNSVGTextManagerInterface) this.mViewManager).setStroke(t3, new DynamicFromObject(obj));
+                break;
+            case 11:
+                ((RNSVGTextManagerInterface) this.mViewManager).setFontWeight(t3, new DynamicFromObject(obj));
+                break;
+            case 12:
+                ((RNSVGTextManagerInterface) this.mViewManager).setFillRule(t3, obj != null ? ((Double) obj).intValue() : 1);
+                break;
+            case 13:
+                ((RNSVGTextManagerInterface) this.mViewManager).setStrokeOpacity(t3, obj != null ? ((Double) obj).floatValue() : 1.0f);
+                break;
+            case 14:
+                ((RNSVGTextManagerInterface) this.mViewManager).setPointerEvents(t3, obj != null ? (String) obj : null);
+                break;
+            case 15:
+                ((RNSVGTextManagerInterface) this.mViewManager).setFillOpacity(t3, obj != null ? ((Double) obj).floatValue() : 1.0f);
+                break;
+            case 16:
+                RNSVGTextManagerInterface rNSVGTextManagerInterface = (RNSVGTextManagerInterface) this.mViewManager;
+                if (obj != null) {
+                    fFloatValue = ((Double) obj).floatValue();
+                }
+                rNSVGTextManagerInterface.setStrokeDashoffset(t3, fFloatValue);
+                break;
+            case 17:
+                ((RNSVGTextManagerInterface) this.mViewManager).setX(t3, new DynamicFromObject(obj));
+                break;
+            case 18:
+                ((RNSVGTextManagerInterface) this.mViewManager).setY(t3, new DynamicFromObject(obj));
+                break;
+            case 19:
+                ((RNSVGTextManagerInterface) this.mViewManager).setDx(t3, new DynamicFromObject(obj));
+                break;
+            case 20:
+                ((RNSVGTextManagerInterface) this.mViewManager).setDy(t3, new DynamicFromObject(obj));
+                break;
+            case 21:
+                ((RNSVGTextManagerInterface) this.mViewManager).setFill(t3, new DynamicFromObject(obj));
+                break;
+            case 22:
+                ((RNSVGTextManagerInterface) this.mViewManager).setFont(t3, new DynamicFromObject(obj));
+                break;
+            case 23:
+                ((RNSVGTextManagerInterface) this.mViewManager).setMask(t3, obj != null ? (String) obj : null);
+                break;
+            case 24:
+                ((RNSVGTextManagerInterface) this.mViewManager).setName(t3, obj != null ? (String) obj : null);
+                break;
+            case 25:
+                RNSVGTextManagerInterface rNSVGTextManagerInterface2 = (RNSVGTextManagerInterface) this.mViewManager;
+                if (obj != null) {
+                    fFloatValue = ((Double) obj).floatValue();
+                }
+                rNSVGTextManagerInterface2.setStrokeMiterlimit(t3, fFloatValue);
+                break;
+            case 26:
+                ((RNSVGTextManagerInterface) this.mViewManager).setColor(t3, ColorPropConverter.getColor(obj, t3.getContext()));
+                break;
+            case 27:
+                ((RNSVGTextManagerInterface) this.mViewManager).setVectorEffect(t3, obj != null ? ((Double) obj).intValue() : 0);
+                break;
+            case 28:
+                ((RNSVGTextManagerInterface) this.mViewManager).setMarkerStart(t3, obj != null ? (String) obj : null);
+                break;
+            case 29:
+                ((RNSVGTextManagerInterface) this.mViewManager).setBaselineShift(t3, new DynamicFromObject(obj));
+                break;
+            case 30:
+                ((RNSVGTextManagerInterface) this.mViewManager).setFontSize(t3, new DynamicFromObject(obj));
+                break;
+            case 31:
+                ((RNSVGTextManagerInterface) this.mViewManager).setStrokeDasharray(t3, new DynamicFromObject(obj));
+                break;
+            case 32:
+                ((RNSVGTextManagerInterface) this.mViewManager).setInlineSize(t3, new DynamicFromObject(obj));
+                break;
+            case 33:
+                ((RNSVGTextManagerInterface) this.mViewManager).setClipPath(t3, obj != null ? (String) obj : null);
+                break;
+            case 34:
+                ((RNSVGTextManagerInterface) this.mViewManager).setClipRule(t3, obj != null ? ((Double) obj).intValue() : 0);
+                break;
+            case 35:
+                ((RNSVGTextManagerInterface) this.mViewManager).setStrokeLinecap(t3, obj != null ? ((Double) obj).intValue() : 0);
+                break;
+            case 36:
+                ((RNSVGTextManagerInterface) this.mViewManager).setTextLength(t3, new DynamicFromObject(obj));
+                break;
+            case 37:
+                ((RNSVGTextManagerInterface) this.mViewManager).setDisplay(t3, obj != null ? (String) obj : null);
+                break;
+            case 38:
+                ((RNSVGTextManagerInterface) this.mViewManager).setStrokeLinejoin(t3, obj != null ? ((Double) obj).intValue() : 0);
+                break;
+            case 39:
+                ((RNSVGTextManagerInterface) this.mViewManager).setResponsible(t3, obj != null ? ((Boolean) obj).booleanValue() : false);
+                break;
+            case 40:
+                ((RNSVGTextManagerInterface) this.mViewManager).setStrokeWidth(t3, new DynamicFromObject(obj));
+                break;
+            default:
+                super.kotlinCompat$setProperty(t3, str, obj);
+                break;
+        }
+    }
+}

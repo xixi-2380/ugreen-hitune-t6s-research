@@ -1,0 +1,130 @@
+{
+  "evidence_id": "ev_a91ad717603989cae28727e421a3b28e2497d4c9fef3ded4bc3af23d8804f304",
+  "subject": {
+    "name": "绿联声学_2.5.2.924.apk",
+    "digest": {
+      "sha256": "f4c62fa7053e7568870960368f5f10f038407ffdb8d0e4a7c39a8b01ff2f59df"
+    },
+    "local_path": "E:\\绿联\\绿联声学_2.5.2.924.apk",
+    "format": "apk",
+    "architecture": null
+  },
+  "provider": {
+    "id": "jadx",
+    "name": "JADX headless",
+    "version": "0.7.1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_android_method",
+  "parameters": {
+    "path": "E:\\绿联\\绿联声学_2.5.2.924.apk",
+    "class_name": "com.ugreen.rnmodule.ear.UGRNEarphoneOtaModule",
+    "method_name": "checkUpdate"
+  },
+  "raw_result": {
+    "server": {
+      "name": "rea-jadx-bridge",
+      "version": "7"
+    },
+    "bridge_sha256": "e5044a8312dd0731f53af3f095508b3e5cff54df6b971c95d4305e2f39b4fa30",
+    "jar_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+    "loaded": {
+      "state": "LOADED",
+      "apk_path": "C:\\Users\\x1767\\AppData\\Local\\Temp\\rea-android-2427bf34a9b7990281871eb3da635564\\target.apk",
+      "class_count": 25262,
+      "resource_count": 4726,
+      "threads": 1,
+      "resources": "full"
+    },
+    "calls": [
+      {
+        "operation": "rea_jvm_status",
+        "input": {},
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"engine_reported_version\":\"0.7.1\",\"available_processors\":14,\"java_version\":\"17.0.14\",\"max_heap_bytes\":8443133952,\"metadata_scope\":\"parsed_members\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "operation": "get_class_summary",
+        "input": {
+          "class_name": "com.ugreen.rnmodule.ear.UGRNEarphoneOtaModule"
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"methods\":[{\"is_constructor\":false,\"name\":\"\\u003cclinit\\u003e\",\"def_pos\":0,\"signature\":\"\\u003cclinit\\u003e(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":true,\"name\":\"\\u003cinit\\u003e\",\"def_pos\":0,\"signature\":\"\\u003cinit\\u003e(com.facebook.react.bridge.ReactApplicationContext): void\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/ReactApplicationContext;)V\"},{\"is_constructor\":false,\"name\":\"a\",\"def_pos\":0,\"signature\":\"a(kotlin.m): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lkotlin/m;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"b\",\"def_pos\":0,\"signature\":\"b(kotlin.m): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lkotlin/m;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"c\",\"def_pos\":0,\"signature\":\"c(com.facebook.react.bridge.Callback, int): kotlin.m\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/Callback;I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"checkUpdate\",\"def_pos\":0,\"signature\":\"checkUpdate(com.facebook.react.bridge.ReadableMap, com.facebook.react.bridge.Promise): void\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/ReadableMap;Lcom/facebook/react/bridge/Promise;)V\"},{\"is_constructor\":false,\"name\":\"checkUpdate$lambda$0\",\"def_pos\":0,\"signature\":\"checkUpdate$lambda$0(com.ugreen.rnmodule.ear.model.ApiBooleanResult): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/rnmodule/ear/model/ApiBooleanResult;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"checkUpdate$lambda$1\",\"def_pos\":0,\"signature\":\"checkUpdate$lambda$1(kotlin.m): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lkotlin/m;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"d\",\"def_pos\":0,\"signature\":\"d(kotlin.m): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lkotlin/m;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"downloadFirmware\",\"def_pos\":0,\"signature\":\"downloadFirmware(com.facebook.react.bridge.ReadableMap, com.facebook.react.bridge.Callback, com.facebook.react.bridge.Promise): void\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/ReadableMap;Lcom/facebook/react/bridge/Callback;Lcom/facebook/react/bridge/Promise;)V\"},{\"is_constructor\":false,\"name\":\"downloadFirmware$lambda$3\",\"def_pos\":0,\"signature\":\"downloadFirmware$lambda$3(com.facebook.react.bridge.Callback, int): kotlin.m\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/Callback;I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"downloadFirmware$lambda$5\",\"def_pos\":0,\"signature\":\"downloadFirmware$lambda$5(com.facebook.react.bridge.Promise, com.ugreen.rnmodule.ear.model.ApiBooleanResult): kotlin.m\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/Promise;Lcom/ugreen/rnmodule/ear/model/ApiBooleanResult;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"downloadFirmware$lambda$5$lambda$4\",\"def_pos\":0,\"signature\":\"downloadFirmware$lambda$5$lambda$4(com.ugreen.rnmodule.ear.model.OtaDownloadData): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lcom/ugreen/rnmodule/ear/model/OtaDownloadData;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"downloadFirmware$lambda$6\",\"def_pos\":0,\"signature\":\"downloadFirmware$lambda$6(kotlin.m): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lkotlin/m;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"e\",\"def_pos\":0,\"signature\":\"e(com.ugreen.rnmodule.ear.model.OtaDownloadData): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lcom/ugreen/rnmodule/ear/model/OtaDownloadData;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"f\",\"def_pos\":0,\"signature\":\"f(kotlin.m): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lkotlin/m;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"g\",\"def_pos\":0,\"signature\":\"g(com.facebook.react.bridge.Promise, com.ugreen.rnmodule.ear.model.ApiBooleanResult): kotlin.m\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/Promise;Lcom/ugreen/rnmodule/ear/model/ApiBooleanResult;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"getEventEmitter\",\"def_pos\":0,\"signature\":\"getEventEmitter(): com.facebook.react.modules.core.DeviceEventManagerModule$RCTDeviceEventEmitter\",\"dex_descriptor\":\"()Lcom/facebook/react/modules/core/DeviceEventManagerModule$RCTDeviceEventEmitter;\"},{\"is_constructor\":false,\"name\":\"getName\",\"def_pos\":0,\"signature\":\"getName(): java.lang.String\",\"dex_descriptor\":\"()Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"onModuleCleanup\",\"def_pos\":0,\"signature\":\"onModuleCleanup(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"onModuleResume\",\"def_pos\":0,\"signature\":\"onModuleResume(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"releaseOta\",\"def_pos\":0,\"signature\":\"releaseOta(com.facebook.react.bridge.ReadableMap, com.facebook.react.bridge.Promise): void\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/ReadableMap;Lcom/facebook/react/bridge/Promise;)V\"},{\"is_constructor\":false,\"name\":\"releaseOta$lambda$9\",\"def_pos\":0,\"signature\":\"releaseOta$lambda$9(com.facebook.react.bridge.Promise, com.ugreen.rnmodule.ear.model.StandardResponse): kotlin.m\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/Promise;Lcom/ugreen/rnmodule/ear/model/StandardResponse;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"releaseOta$lambda$9$lambda$8\",\"def_pos\":0,\"signature\":\"releaseOta$lambda$9$lambda$8(kotlin.m): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lkotlin/m;)Lcom/facebook/react/bridge/WritableMap;\"},{\"is_constructor\":false,\"name\":\"startUpgrade\",\"def_pos\":0,\"signature\":\"startUpgrade(com.facebook.react.bridge.ReadableMap, com.facebook.react.bridge.Promise): void\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/ReadableMap;Lcom/facebook/react/bridge/Promise;)V\"},{\"is_constructor\":false,\"name\":\"startUpgrade$lambda$7\",\"def_pos\":0,\"signature\":\"startUpgrade$lambda$7(kotlin.m): com.facebook.react.bridge.WritableMap\",\"dex_descriptor\":\"(Lkotlin/m;)Lcom/facebook/react/bridge/WritableMap;\"}],\"fields\":[{\"def_pos\":0,\"type\":\"com.ugreen.rnmodule.ear.C\",\"name\":\"Companion\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"MODULE_NAME\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"TAG\"},{\"def_pos\":0,\"type\":\"com.ugreen.rnmodule.ear.controller.q\",\"name\":\"otaController\"}],\"raw_name\":\"com.ugreen.rnmodule.ear.UGRNEarphoneOtaModule\",\"method_count\":26,\"full_name\":\"com.ugreen.rnmodule.ear.UGRNEarphoneOtaModule\",\"field_count\":4,\"name\":\"UGRNEarphoneOtaModule\",\"inner_class_count\":0,\"inner_classes\":[]}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "operation": "get_method_body",
+        "input": {
+          "class_name": "com.ugreen.rnmodule.ear.UGRNEarphoneOtaModule",
+          "method_name": "checkUpdate",
+          "overload_index": 0,
+          "smali_fallback": true
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"mode\":\"java\",\"class_name\":\"com.ugreen.rnmodule.ear.UGRNEarphoneOtaModule\",\"dex_descriptor\":\"(Lcom/facebook/react/bridge/ReadableMap;Lcom/facebook/react/bridge/Promise;)V\",\"overload_count\":1,\"method_name\":\"checkUpdate\",\"overload_index\":0,\"full_name\":\"com.ugreen.rnmodule.ear.UGRNEarphoneOtaModule.checkUpdate\",\"fell_back\":false,\"markers\":[],\"body\":\"    @ReactMethod\\r\\n    public final void checkUpdate(ReadableMap params, Promise promise) {\\r\\n        kotlin.jvm.internal.h.g(params, \\\"params\\\");\\r\\n        kotlin.jvm.internal.h.g(promise, \\\"promise\\\");\\r\\n        if (this.otaController \\u003d\\u003d null) {\\r\\n            ReactApplicationContext reactApplicationContext \\u003d getReactApplicationContext();\\r\\n            kotlin.jvm.internal.h.f(reactApplicationContext, \\\"getReactApplicationContext(...)\\\");\\r\\n            this.otaController \\u003d new com.ugreen.rnmodule.ear.controller.q(reactApplicationContext, getModuleScope());\\r\\n        }\\r\\n        OtaCheckParams params2 \\u003d ParamParsersKt.toOtaCheckParams(params);\\r\\n        com.ugreen.rnmodule.ear.controller.q qVar \\u003d this.otaController;\\r\\n        if (qVar !\\u003d null) {\\r\\n            kotlin.jvm.internal.h.g(params2, \\\"params\\\");\\r\\n            if (com.th3rdwave.safeareacontext.g.f26796b \\u003d\\u003d null) {\\r\\n                com.th3rdwave.safeareacontext.g.f26796b \\u003d new S9.a();\\r\\n            }\\r\\n            S9.a aVar \\u003d com.th3rdwave.safeareacontext.g.f26796b;\\r\\n            if (aVar !\\u003d null \\u0026\\u0026 aVar.f4700l) {\\r\\n                qVar.f29564f.n(com.ugreen.common.g.f27625E, true);\\r\\n            }\\r\\n            checkUpdate$lambda$0(new ApiBooleanResult(true, new OtaCheckData(false, null, null, null, null, null, null, 124, null), null));\\r\\n        }\\r\\n        promise.resolve(EarMappersKt.toWritableMap(new StandardResponse(null, 0, \\\"receive checkUpdate ok\\\"), new u(12)));\\r\\n    }\"}"
+            }
+          ],
+          "isError": false
+        }
+      }
+    ]
+  },
+  "normalized_result": {
+    "engine": {
+      "name": "jadx-headless-mcp",
+      "version": "0.7.1",
+      "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+      "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+      "worker_count": 1,
+      "heap_limit_mib": 8052
+    },
+    "class_name": "com.ugreen.rnmodule.ear.UGRNEarphoneOtaModule",
+    "method": {
+      "name": "checkUpdate",
+      "reported_signature": "checkUpdate(com.facebook.react.bridge.ReadableMap, com.facebook.react.bridge.Promise): void",
+      "overload_index": 0,
+      "is_constructor": false,
+      "dex_descriptor": "(Lcom/facebook/react/bridge/ReadableMap;Lcom/facebook/react/bridge/Promise;)V"
+    },
+    "overload_count": 1,
+    "representation": "java",
+    "body_status": "available",
+    "fell_back": false,
+    "markers": [],
+    "source": {
+      "status": "complete",
+      "text": "    @ReactMethod\r\n    public final void checkUpdate(ReadableMap params, Promise promise) {\r\n        kotlin.jvm.internal.h.g(params, \"params\");\r\n        kotlin.jvm.internal.h.g(promise, \"promise\");\r\n        if (this.otaController == null) {\r\n            ReactApplicationContext reactApplicationContext = getReactApplicationContext();\r\n            kotlin.jvm.internal.h.f(reactApplicationContext, \"getReactApplicationContext(...)\");\r\n            this.otaController = new com.ugreen.rnmodule.ear.controller.q(reactApplicationContext, getModuleScope());\r\n        }\r\n        OtaCheckParams params2 = ParamParsersKt.toOtaCheckParams(params);\r\n        com.ugreen.rnmodule.ear.controller.q qVar = this.otaController;\r\n        if (qVar != null) {\r\n            kotlin.jvm.internal.h.g(params2, \"params\");\r\n            if (com.th3rdwave.safeareacontext.g.f26796b == null) {\r\n                com.th3rdwave.safeareacontext.g.f26796b = new S9.a();\r\n            }\r\n            S9.a aVar = com.th3rdwave.safeareacontext.g.f26796b;\r\n            if (aVar != null && aVar.f4700l) {\r\n                qVar.f29564f.n(com.ugreen.common.g.f27625E, true);\r\n            }\r\n            checkUpdate$lambda$0(new ApiBooleanResult(true, new OtaCheckData(false, null, null, null, null, null, null, 124, null), null));\r\n        }\r\n        promise.resolve(EarMappersKt.toWritableMap(new StandardResponse(null, 0, \"receive checkUpdate ok\"), new u(12)));\r\n    }",
+      "reported_total_bytes": null
+    }
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Static decompiler observations do not establish runtime behavior; the APK is never executed.",
+    "Method signatures use provider display types; DEX prototypes come from frozen JADX metadata. Display names may be aliases, and overload indices are local to this engine and artifact.",
+    "Class inventories use parsed metadata before code generation, including synthetic members that may be omitted from decompiled source. Source positions remain unknown.",
+    "Incoming reference totals count JADX using nodes. Direct invoke entries within a using method report raw DEX code-unit offsets and method indexes, but coverage is limited to those nodes and directly matched invokes; it does not establish every possible dynamic or reflective call site.",
+    "Manifest summaries are parsed once by REA's bridge from the exact root AndroidManifest.xml resource, using namespace-aware XML attributes; decoded XML is retained. APK signatures, split APKs, native libraries and Android runtime capture are not verified by this provider."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": []
+}

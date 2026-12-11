@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>T6s Studio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><span class="eyebrow">UGREEN HiTune T6s · WS205</span><h1>T6s Studio<span class="badge">预览版</span></h1></div><button class="icon" id="logButton" aria-label="打开诊断记录">☷</button></header>
+<div id="notice" role="status" aria-live="polite"></div>
+<main>
+<section class="page active" id="page-home">
+  <div class="hero"><div class="hero-top"><span id="connectionTag" class="pill">尚未连接</span><span class="subtle">你的耳机，你来设定</span></div>
+    <div class="earbuds" aria-hidden="true"><i class="ear left"></i><i class="ear right"></i><span class="orbit"></span></div>
+    <h2 id="deviceTitle">HiTune T6s</h2><p id="versionLine">连接后读取耳机实际状态</p>
+    <div class="battery-grid"><div><b id="leftBattery">—</b><small>左耳</small></div><div><b id="rightBattery">—</b><small>右耳</small></div><div><b id="caseBattery">—</b><small>充电盒</small></div></div>
+    <div class="actions"><button class="primary" id="connectButton">连接耳机</button><button id="refreshButton">刷新状态</button><button class="quiet" id="disconnectButton">断开控制</button></div>
+  </div>
+  <div class="card"><div class="row"><h3>最近一次耳机回读</h3><span id="freshness">尚未读取</span></div><p>页面设定、耳机应答和实际回读分别记录。重启后是否保存，需要再次连接确认。</p><div id="transaction" class="status-line">准备就绪</div></div>
+  <div class="two-col"><button class="feature" data-page="sound"><span>◉</span><b>声音与降噪</b><small>EQ、模式、提示音</small></button><button class="feature" data-page="gesture"><span>⌁</span><b>触控手势</b><small>左右耳独立设置</small></button></div>
+  <div class="card"><h3>能力状态</h3><div class="cap-row"><span>常规设置</span><span class="chip">协议已定位 · 写入待实机验证</span></div><div class="cap-row"><span>耳机自定义 EQ</span><span id="eqCapability" class="chip amber">尚未验证</span></div><div class="cap-row"><span>单击切换音源</span><span class="chip amber">未找到原生动作</span></div></div>
+</section>
+<section class="page" id="page-sound">
+  <div class="section-title"><span class="eyebrow">SOUND</span><h2>声音，随心调节</h2></div>
+  <div class="card"><h3>降噪控制</h3><div class="segmented"><button data-action="ancMode" data-value="1" data-write>降噪</button><button data-action="ancMode" data-value="0" data-write>关闭</button><button data-action="ancMode" data-value="2" data-write>通透</button></div><div class="row space"><span>降噪深度</span><span id="noiseValue">—</span></div><div class="segmented"><button data-action="ancDepth" data-value="193" data-write>轻度</button><button data-action="ancDepth" data-value="177" data-write>中度</button><button data-action="ancDepth" data-value="161" data-write>深度</button></div><p>档位为协议枚举。自动降噪、通透强度尚未取得 T6s 支持证据。</p></div>
+  <div class="card"><div class="row"><h3>均衡器</h3><span id="eqValue">—</span></div><div id="eqPresets" class="preset-grid"></div></div>
+  <details class="card" id="factoryEq">
+    <summary>查看原厂 EQ 参数</summary>
+    <p>取自 WS205 0.3.0 固件的 MusicEqBt 节点。这里切换的是查看项。</p>
+    <div class="row"><label for="factoryEqMode">预设</label><select id="factoryEqMode"></select></div>
+    <p id="factoryEqGain"></p>
+    <table class="eq-filter-table"><thead><tr><th scope="col">滤波段</th><th scope="col">频率 (Hz)</th><th scope="col">增益 (dB)</th><th scope="col">Q</th></tr></thead><tbody id="factoryEqFilters"></tbody></table>
+  </details>
+  <div class="card"><div class="row"><h3>自定义 EQ 曲线</h3><span id="customTag" class="chip amber">本机草稿</span></div><p id="customDescription">可先编辑和保存曲线草稿。绿联协议需要同一连接中有效的频段读回，才开放写入。</p>
+    <div class="actions"><button id="queryEqButton">查询耳机频段</button><button id="loadDeviceEqButton">载入读回曲线</button></div><p id="eqQueryStatus" role="status">连接后可进行只读查询</p>
+    <div class="actions"><button id="probeRcspEq" data-rcsp="rcspEq" disabled>读取杰理 EQ（经典蓝牙）</button><button id="probeBleEq" data-rcsp="rcspEq" disabled>读取杰理 EQ（低功耗蓝牙）</button><button id="copyRcspEq" disabled>复制杰理曲线到草稿</button></div><p id="rcspEq" role="status">等待杰理 EQ 查询</p>
+    <div id="eqBands"></div><div class="actions"><button id="saveEqDraftButton">保存草稿</button><button id="sendEqButton" class="primary">写入耳机 EQ</button><button id="activateEqButton">启用自定义模式</button></div><p>增益采用源码中的 -6 至 +6 协议值；频率字段为 fc。没有读回依据时不会写入。</p>
+  </div>
+  <div class="card"><div class="setting"><div><b>游戏模式</b><small>高音质解码开启时不能启用</small></div><button id="gameToggle" data-toggle="game" data-write>—</button></div><div class="setting"><div><b>空间音效</b><small>0.3.0 切换后 EQ 可能恢复为经典</small></div><button id="spatialToggle" data-toggle="spatial" data-write>—</button></div><div class="setting"><div><b>高音质解码</b><small id="codecLine">连接后显示编码信息</small></div><button id="highQualityToggle" data-toggle="highQuality" data-write>—</button></div></div>
+  <div class="card"><h3>提示音</h3><div class="row"><label for="language">语言 / 提示音</label><select id="language"><option value="" disabled selected>尚未读取</option><option value="1">中文</option><option value="0">英文</option><option value="2">提示音</option></select><button id="languageApply" data-write>应用</button></div><div class="row space"><label for="promptVolume">音量等级</label><output id="volumeLabel">8</output></div><input id="promptVolume" type="range" min="1" max="15" value="8"><p id="promptReadback">耳机读回：尚未取得音量</p><button id="volumeApply" data-write>应用音量</button></div>
+</section>
+<section class="page" id="page-gesture">
+  <div class="section-title"><span class="eyebrow">TOUCH CONTROL</span><h2>每一次轻触，都由你决定</h2></div>
+  <div class="card"><p>提交会包含左右耳全部八项，使用前先读取当前设置。左右耳固件都为 0.3.0 时，可选实验双击动作。游戏模式需要关闭高音质解码，切换空间音效会把 EQ 预设切回经典。</p><p id="gestureStatus">尚未读到八项手势</p><div id="gestures"></div><div class="actions"><button id="gestureApply" class="primary" data-write>应用手势方案</button><button id="gestureRevert">恢复为最近读回值</button></div></div>
+  <div class="card accent"><h3>单击切换手机 / 电脑</h3><p>双连自动交接已经实测可用。原生切换动作仍待查证，可尝试读取杰理按键映射以补充证据。</p><button id="probeRcspKeys" data-rcsp="rcspKeys" disabled>读取杰理按键映射</button><p id="rcspKeys" role="status">等待查询</p></div>
+</section>
+<section class="page" id="page-dual">
+  <div class="section-title"><span class="eyebrow">TWO DEVICES</span><h2>两台设备，一个连接中心</h2></div>
+  <div class="card"><div class="setting"><div><b>设备双连</b><small>高音质解码开启时不能启用</small></div><button id="dualToggle" data-toggle="dual" data-write>—</button></div><div id="phones" class="phone-list"><p>刷新后显示耳机报告的连接设备</p></div><p>列表表示已连接设备，不能单凭列表顺序判断当前音源。</p></div>
+  <div class="card"><div class="row"><h3>手机 / Windows 协作切换</h3><span class="chip amber">USB 测试功能</span></div><p>选择两端的播放器后，先暂停当前端、确认状态，再播放另一端。耳机保持双连，声音交接仍需实测。本功能使用下面的按钮触发。</p>
+    <details><summary>首次连接方法</summary><p>在电脑运行配套程序，并通过 ADB 建立 USB 转发。将程序窗口中的配对码填入下方；两端播放器都应先手动播放一次再暂停。</p><p>手机播放器控制需要你在系统中授予“通知使用权”。此权限范围较广；本 APP 只用它取得媒体会话，不读取或保存通知内容。普通耳机设置不需要这项权限。</p><button id="relayPermission">打开通知使用权设置</button></details>
+    <div class="row space"><input id="relayCode" placeholder="Windows 窗口中的配对码" autocomplete="off" type="password" maxlength="32" aria-label="Windows 配对码"><button id="relayPair">连接</button></div>
+    <p id="relayStatus" role="status">尚未连接配套程序</p>
+    <label class="relay-label" for="phonePlayer">手机播放器</label><select id="phonePlayer"><option value="">请刷新并选择</option></select>
+    <label class="relay-label" for="windowsPlayer">Windows 播放器</label><select id="windowsPlayer"><option value="">请刷新并选择</option></select>
+    <div class="actions"><button id="relayRefresh">刷新播放器</button><button id="toPhone">切到手机</button><button id="toWindows">切到 Windows</button></div>
+    <p>仅适用于提供系统播放控制的播放器。单击耳机触发尚未实现；没有将电量通知或普通暂停事件当作单击。</p>
+  </div>
+  <div class="card"><h3>寻找耳机</h3><p>确认耳机没有佩戴后再播放提示声。30 秒后自动发送停止命令。</p><div class="actions"><button id="findLeft" data-write>左耳提示声</button><button id="findRight" data-write>右耳提示声</button><button id="findStop">停止提示声</button></div></div>
+</section>
+<section class="page" id="page-profiles">
+  <div class="section-title"><span class="eyebrow">YOUR PRESETS</span><h2>把喜欢的设置，留成方案</h2></div>
+  <div class="card"><h3>保存当前方案</h3><p>保存最近读回的设置和本机 EQ 草稿。应用前可以查看差异；不会包含恢复出厂或断开设备动作。</p><div class="row"><input id="profileName" maxlength="40" placeholder="例如：通勤 / 工作 / 游戏"><button id="saveProfile" class="primary">保存</button></div></div>
+  <div id="profiles"></div><div class="actions"><button id="exportProfiles">导出方案</button><button id="importProfiles">导入方案</button></div>
+  <div class="card"><h3>应用中的设备别名</h3><p>别名只保存在本 APP，不更改系统蓝牙名称。</p><div class="row"><input id="aliasInput" maxlength="40" placeholder="我的 T6s"><button id="saveAlias">保存</button></div></div>
+  <div class="card"><h3>暂未确认的耳机能力</h3><p>风噪、佩戴检测、音频共享、自动关机时长、空间音效强度及具体编码选择，尚无足够 T6s 依据。本版不开放这些写入。</p><p>固件升级不在本 APP 的操作范围内。</p></div>
+  <div class="card danger"><h3>恢复出厂设置</h3><p>这是耳机的原生重置操作，会影响现有配置和连接。只有明确确认后才发送。</p><button id="factoryReset" data-write>恢复出厂…</button></div>
+</section>
+</main>
+<nav aria-label="主要页面"><button class="selected" data-page="home"><span>◉</span>耳机</button><button data-page="sound"><span>≋</span>声音</button><button data-page="gesture"><span>⌁</span>手势</button><button data-page="dual"><span>⇄</span>双连</button><button data-page="profiles"><span>▤</span>方案</button></nav>
+<dialog id="deviceDialog"><div class="row"><h3>选择已配对的 T6s</h3><button id="closeDevices" class="quiet">关闭</button></div><p>先在系统蓝牙中配对，并退出官方 APP 的控制连接。</p><div id="devices"></div><button id="reloadDevices">重新读取列表</button></dialog>
+<dialog id="logDialog"><div class="row"><h3>诊断记录</h3><button id="closeLogs" class="quiet">关闭</button></div><p>记录包含原始蓝牙数据，导出前请留意设备名称与地址。</p><div class="actions"><button id="exportLogs">导出记录</button><button id="readLogs">刷新</button></div><pre id="logs"></pre></dialog>
+<script src="model.js"></script><script src="factory-eq.js"></script><script src="app.js"></script>
+</body></html>

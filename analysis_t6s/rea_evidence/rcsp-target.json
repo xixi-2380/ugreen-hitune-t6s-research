@@ -1,0 +1,130 @@
+{
+  "evidence_id": "ev_b9dce2a352534d3ba130c79f431c1f77adbf39ef8fec75f4d3fa557021c94f6b",
+  "subject": {
+    "name": "绿联声学_2.5.2.924.apk",
+    "digest": {
+      "sha256": "f4c62fa7053e7568870960368f5f10f038407ffdb8d0e4a7c39a8b01ff2f59df"
+    },
+    "local_path": "E:\\绿联\\绿联声学_2.5.2.924.apk",
+    "format": "apk",
+    "architecture": null
+  },
+  "provider": {
+    "id": "jadx",
+    "name": "JADX headless",
+    "version": "0.7.1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_android_method",
+  "parameters": {
+    "path": "E:\\绿联\\绿联声学_2.5.2.924.apk",
+    "class_name": "com.jieli.jl_rcsp.impl.RcspOpImpl",
+    "method_name": "switchConnectedDevice"
+  },
+  "raw_result": {
+    "server": {
+      "name": "rea-jadx-bridge",
+      "version": "7"
+    },
+    "bridge_sha256": "e5044a8312dd0731f53af3f095508b3e5cff54df6b971c95d4305e2f39b4fa30",
+    "jar_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+    "loaded": {
+      "state": "LOADED",
+      "apk_path": "C:\\Users\\x1767\\AppData\\Local\\Temp\\rea-android-2427bf34a9b7990281871eb3da635564\\target.apk",
+      "class_count": 25262,
+      "resource_count": 4726,
+      "threads": 1,
+      "resources": "full"
+    },
+    "calls": [
+      {
+        "operation": "rea_jvm_status",
+        "input": {},
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"engine_reported_version\":\"0.7.1\",\"available_processors\":14,\"java_version\":\"17.0.14\",\"max_heap_bytes\":8443133952,\"metadata_scope\":\"parsed_members\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "operation": "get_class_summary",
+        "input": {
+          "class_name": "com.jieli.jl_rcsp.impl.RcspOpImpl"
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"methods\":[{\"is_constructor\":true,\"name\":\"\\u003cinit\\u003e\",\"def_pos\":0,\"signature\":\"\\u003cinit\\u003e(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":true,\"name\":\"\\u003cinit\\u003e\",\"def_pos\":0,\"signature\":\"\\u003cinit\\u003e(com.jieli.jl_rcsp.model.Option): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/model/Option;)V\"},{\"is_constructor\":false,\"name\":\"a\",\"def_pos\":0,\"signature\":\"a(com.jieli.jl_rcsp.interfaces.rcsp.RcspCommandCallback, android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.BaseError): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/interfaces/rcsp/RcspCommandCallback;Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/BaseError;)V\"},{\"is_constructor\":false,\"name\":\"access$000\",\"def_pos\":0,\"signature\":\"access$000(com.jieli.jl_rcsp.impl.RcspOpImpl, android.bluetooth.BluetoothDevice): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/impl/RcspOpImpl;Landroid/bluetooth/BluetoothDevice;)V\"},{\"is_constructor\":false,\"name\":\"access$100\",\"def_pos\":0,\"signature\":\"access$100(com.jieli.jl_rcsp.impl.RcspOpImpl, android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.BaseError): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/impl/RcspOpImpl;Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/BaseError;)V\"},{\"is_constructor\":false,\"name\":\"addDataHandlerInCache\",\"def_pos\":0,\"signature\":\"addDataHandlerInCache(android.bluetooth.BluetoothDevice): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;)V\"},{\"is_constructor\":false,\"name\":\"callbackErrorEvent\",\"def_pos\":0,\"signature\":\"callbackErrorEvent(com.jieli.jl_rcsp.model.base.BaseError): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/model/base/BaseError;)V\"},{\"is_constructor\":false,\"name\":\"getCmdSn\",\"def_pos\":0,\"signature\":\"getCmdSn(android.bluetooth.BluetoothDevice): int\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;)I\"},{\"is_constructor\":false,\"name\":\"getDeviceInfo\",\"def_pos\":0,\"signature\":\"getDeviceInfo(): com.jieli.jl_rcsp.model.device.DeviceInfo\",\"dex_descriptor\":\"()Lcom/jieli/jl_rcsp/model/device/DeviceInfo;\"},{\"is_constructor\":false,\"name\":\"getDeviceInfo\",\"def_pos\":0,\"signature\":\"getDeviceInfo(android.bluetooth.BluetoothDevice): com.jieli.jl_rcsp.model.device.DeviceInfo\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;)Lcom/jieli/jl_rcsp/model/device/DeviceInfo;\"},{\"is_constructor\":false,\"name\":\"getTargetDevice\",\"def_pos\":0,\"signature\":\"getTargetDevice(): android.bluetooth.BluetoothDevice\",\"dex_descriptor\":\"()Landroid/bluetooth/BluetoothDevice;\"},{\"is_constructor\":false,\"name\":\"handleDeviceConnectedEvent\",\"def_pos\":0,\"signature\":\"handleDeviceConnectedEvent(android.bluetooth.BluetoothDevice): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;)V\"},{\"is_constructor\":false,\"name\":\"handleDeviceConnection\",\"def_pos\":0,\"signature\":\"handleDeviceConnection(android.bluetooth.BluetoothDevice, int): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;I)V\"},{\"is_constructor\":false,\"name\":\"handleRcspCommand\",\"def_pos\":0,\"signature\":\"handleRcspCommand(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.CommandBase, int): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/CommandBase;I)V\"},{\"is_constructor\":false,\"name\":\"handleRcspResponse\",\"def_pos\":0,\"signature\":\"handleRcspResponse(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.CommandBase): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/CommandBase;)V\"},{\"is_constructor\":false,\"name\":\"handleReceiveDevRcspCmd\",\"def_pos\":0,\"signature\":\"handleReceiveDevRcspCmd(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.BasePacket): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/BasePacket;)V\"},{\"is_constructor\":false,\"name\":\"isRcspInit\",\"def_pos\":0,\"signature\":\"isRcspInit(): boolean\",\"dex_descriptor\":\"()Z\"},{\"is_constructor\":false,\"name\":\"lambda$notifyErrorEvent$0\",\"def_pos\":0,\"signature\":\"lambda$notifyErrorEvent$0(com.jieli.jl_rcsp.interfaces.rcsp.RcspCommandCallback, android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.BaseError): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/interfaces/rcsp/RcspCommandCallback;Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/BaseError;)V\"},{\"is_constructor\":false,\"name\":\"notifyBtDeviceConnection\",\"def_pos\":0,\"signature\":\"notifyBtDeviceConnection(android.bluetooth.BluetoothDevice, int): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;I)V\"},{\"is_constructor\":false,\"name\":\"notifyErrorEvent\",\"def_pos\":0,\"signature\":\"notifyErrorEvent(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.interfaces.rcsp.RcspCommandCallback\\u003cT extends com.jieli.jl_rcsp.model.base.CommandBase\\u003e, com.jieli.jl_rcsp.model.base.BaseError): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/interfaces/rcsp/RcspCommandCallback;Lcom/jieli/jl_rcsp/model/base/BaseError;)V\"},{\"is_constructor\":false,\"name\":\"notifyRcspError\",\"def_pos\":0,\"signature\":\"notifyRcspError(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.BaseError): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/BaseError;)V\"},{\"is_constructor\":false,\"name\":\"notifyReceiveDeviceData\",\"def_pos\":0,\"signature\":\"notifyReceiveDeviceData(android.bluetooth.BluetoothDevice, byte[]): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;[B)V\"},{\"is_constructor\":false,\"name\":\"receiveDataFromDevice\",\"def_pos\":0,\"signature\":\"receiveDataFromDevice(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.BasePacket): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/BasePacket;)V\"},{\"is_constructor\":false,\"name\":\"registerOnRcspCallback\",\"def_pos\":0,\"signature\":\"registerOnRcspCallback(com.jieli.jl_rcsp.interfaces.rcsp.OnRcspCallback): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/interfaces/rcsp/OnRcspCallback;)V\"},{\"is_constructor\":false,\"name\":\"registerOnRcspEventListener\",\"def_pos\":0,\"signature\":\"registerOnRcspEventListener(com.jieli.jl_rcsp.interfaces.rcsp.OnRcspEventListener): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/interfaces/rcsp/OnRcspEventListener;)V\"},{\"is_constructor\":false,\"name\":\"release\",\"def_pos\":0,\"signature\":\"release(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"sendCommandAsync\",\"def_pos\":0,\"signature\":\"sendCommandAsync(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.CommandBase, int, com.jieli.jl_rcsp.interfaces.rcsp.RcspCommandCallback\\u003cT extends com.jieli.jl_rcsp.model.base.CommandBase\\u003e): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/CommandBase;ILcom/jieli/jl_rcsp/interfaces/rcsp/RcspCommandCallback;)V\"},{\"is_constructor\":false,\"name\":\"sendCommandResponse\",\"def_pos\":0,\"signature\":\"sendCommandResponse(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.CommandBase, com.jieli.jl_rcsp.interfaces.rcsp.RcspCommandCallback\\u003cT extends com.jieli.jl_rcsp.model.base.CommandBase\\u003e): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/CommandBase;Lcom/jieli/jl_rcsp/interfaces/rcsp/RcspCommandCallback;)V\"},{\"is_constructor\":false,\"name\":\"sendRcspCommand\",\"def_pos\":0,\"signature\":\"sendRcspCommand(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.CommandBase, int, com.jieli.jl_rcsp.interfaces.rcsp.RcspCommandCallback\\u003cT extends com.jieli.jl_rcsp.model.base.CommandBase\\u003e): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/CommandBase;ILcom/jieli/jl_rcsp/interfaces/rcsp/RcspCommandCallback;)V\"},{\"is_constructor\":false,\"name\":\"sendRcspCommand\",\"def_pos\":0,\"signature\":\"sendRcspCommand(android.bluetooth.BluetoothDevice, com.jieli.jl_rcsp.model.base.CommandBase, com.jieli.jl_rcsp.interfaces.rcsp.RcspCommandCallback\\u003cT extends com.jieli.jl_rcsp.model.base.CommandBase\\u003e): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;Lcom/jieli/jl_rcsp/model/base/CommandBase;Lcom/jieli/jl_rcsp/interfaces/rcsp/RcspCommandCallback;)V\"},{\"is_constructor\":false,\"name\":\"setCmdSnGenerator\",\"def_pos\":0,\"signature\":\"setCmdSnGenerator(com.jieli.jl_rcsp.interfaces.bluetooth.CmdSnGenerator): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/interfaces/bluetooth/CmdSnGenerator;)V\"},{\"is_constructor\":false,\"name\":\"setTargetDevice\",\"def_pos\":0,\"signature\":\"setTargetDevice(android.bluetooth.BluetoothDevice): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;)V\"},{\"is_constructor\":false,\"name\":\"switchConnectedDevice\",\"def_pos\":0,\"signature\":\"switchConnectedDevice(android.bluetooth.BluetoothDevice): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;)V\"},{\"is_constructor\":false,\"name\":\"syncDeviceInfo\",\"def_pos\":0,\"signature\":\"syncDeviceInfo(android.bluetooth.BluetoothDevice): void\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;)V\"},{\"is_constructor\":false,\"name\":\"unregisterOnRcspCallback\",\"def_pos\":0,\"signature\":\"unregisterOnRcspCallback(com.jieli.jl_rcsp.interfaces.rcsp.OnRcspCallback): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/interfaces/rcsp/OnRcspCallback;)V\"},{\"is_constructor\":false,\"name\":\"unregisterOnRcspEventListener\",\"def_pos\":0,\"signature\":\"unregisterOnRcspEventListener(com.jieli.jl_rcsp.interfaces.rcsp.OnRcspEventListener): void\",\"dex_descriptor\":\"(Lcom/jieli/jl_rcsp/interfaces/rcsp/OnRcspEventListener;)V\"}],\"fields\":[{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"TAG\"},{\"def_pos\":0,\"type\":\"com.jieli.jl_rcsp.interfaces.bluetooth.CmdSnGenerator\",\"name\":\"mCmdSnGenerator\"},{\"def_pos\":0,\"type\":\"android.os.Handler\",\"name\":\"mHandler\"},{\"def_pos\":0,\"type\":\"com.jieli.jl_rcsp.tool.HealthDataParseHelper\",\"name\":\"mHealthDataParseHelper\"},{\"def_pos\":0,\"type\":\"com.jieli.jl_rcsp.model.Option\",\"name\":\"mOption\"},{\"def_pos\":0,\"type\":\"com.jieli.jl_rcsp.tool.callback.RcspCallbackManager\",\"name\":\"mRcspCallbackManager\"},{\"def_pos\":0,\"type\":\"com.jieli.jl_rcsp.tool.RcspDataHandler\",\"name\":\"mRcspDataHandler\"},{\"def_pos\":0,\"type\":\"com.jieli.jl_rcsp.tool.callback.RcspEventListenerManager\",\"name\":\"mRcspEventListenerManager\"},{\"def_pos\":0,\"type\":\"com.jieli.jl_rcsp.tool.DeviceStatusManager\",\"name\":\"mStatusManager\"},{\"def_pos\":0,\"type\":\"android.bluetooth.BluetoothDevice\",\"name\":\"mTargetDevice\"},{\"def_pos\":0,\"type\":\"boolean\",\"name\":\"sUseNewDataHandler\"}],\"raw_name\":\"com.jieli.jl_rcsp.impl.RcspOpImpl\",\"method_count\":36,\"full_name\":\"com.jieli.jl_rcsp.impl.RcspOpImpl\",\"field_count\":11,\"name\":\"RcspOpImpl\",\"inner_class_count\":2,\"inner_classes\":[\"com.jieli.jl_rcsp.impl.RcspOpImpl.AnonymousClass1\",\"com.jieli.jl_rcsp.impl.RcspOpImpl.AnonymousClass2\"]}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "operation": "get_method_body",
+        "input": {
+          "class_name": "com.jieli.jl_rcsp.impl.RcspOpImpl",
+          "method_name": "switchConnectedDevice",
+          "overload_index": 0,
+          "smali_fallback": true
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"mode\":\"java\",\"class_name\":\"com.jieli.jl_rcsp.impl.RcspOpImpl\",\"dex_descriptor\":\"(Landroid/bluetooth/BluetoothDevice;)V\",\"overload_count\":1,\"method_name\":\"switchConnectedDevice\",\"overload_index\":0,\"full_name\":\"com.jieli.jl_rcsp.impl.RcspOpImpl.switchConnectedDevice\",\"fell_back\":false,\"markers\":[],\"body\":\"    @Override // com.jieli.jl_rcsp.interfaces.rcsp.IRcspOp\\r\\n    public void switchConnectedDevice(BluetoothDevice bluetoothDevice) {\\r\\n        List\\u003cBluetoothDevice\\u003e deviceList \\u003d DataHandlerCache.getInstance().getDeviceList();\\r\\n        if (bluetoothDevice \\u003d\\u003d null || !deviceList.contains(bluetoothDevice) || RcspUtil.deviceEquals(this.mTargetDevice, bluetoothDevice)) {\\r\\n            return;\\r\\n        }\\r\\n        setTargetDevice(bluetoothDevice);\\r\\n    }\"}"
+            }
+          ],
+          "isError": false
+        }
+      }
+    ]
+  },
+  "normalized_result": {
+    "engine": {
+      "name": "jadx-headless-mcp",
+      "version": "0.7.1",
+      "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+      "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+      "worker_count": 1,
+      "heap_limit_mib": 8052
+    },
+    "class_name": "com.jieli.jl_rcsp.impl.RcspOpImpl",
+    "method": {
+      "name": "switchConnectedDevice",
+      "reported_signature": "switchConnectedDevice(android.bluetooth.BluetoothDevice): void",
+      "overload_index": 0,
+      "is_constructor": false,
+      "dex_descriptor": "(Landroid/bluetooth/BluetoothDevice;)V"
+    },
+    "overload_count": 1,
+    "representation": "java",
+    "body_status": "available",
+    "fell_back": false,
+    "markers": [],
+    "source": {
+      "status": "complete",
+      "text": "    @Override // com.jieli.jl_rcsp.interfaces.rcsp.IRcspOp\r\n    public void switchConnectedDevice(BluetoothDevice bluetoothDevice) {\r\n        List<BluetoothDevice> deviceList = DataHandlerCache.getInstance().getDeviceList();\r\n        if (bluetoothDevice == null || !deviceList.contains(bluetoothDevice) || RcspUtil.deviceEquals(this.mTargetDevice, bluetoothDevice)) {\r\n            return;\r\n        }\r\n        setTargetDevice(bluetoothDevice);\r\n    }",
+      "reported_total_bytes": null
+    }
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Static decompiler observations do not establish runtime behavior; the APK is never executed.",
+    "Method signatures use provider display types; DEX prototypes come from frozen JADX metadata. Display names may be aliases, and overload indices are local to this engine and artifact.",
+    "Class inventories use parsed metadata before code generation, including synthetic members that may be omitted from decompiled source. Source positions remain unknown.",
+    "Incoming reference totals count JADX using nodes. Direct invoke entries within a using method report raw DEX code-unit offsets and method indexes, but coverage is limited to those nodes and directly matched invokes; it does not establish every possible dynamic or reflective call site.",
+    "Manifest summaries are parsed once by REA's bridge from the exact root AndroidManifest.xml resource, using namespace-aware XML attributes; decoded XML is retained. APK signatures, split APKs, native libraries and Android runtime capture are not verified by this provider."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": []
+}

@@ -1,0 +1,41 @@
+package P1;
+
+import B4.C0165e;
+import android.app.ActivityManager;
+import android.content.Context;
+import android.os.Build;
+import com.yalantis.ucrop.view.CropImageView;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class f {
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public static final int f3999e;
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final Context f4000a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final ActivityManager f4001b;
+    public final C0165e c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final float f4002d;
+
+    static {
+        f3999e = Build.VERSION.SDK_INT < 26 ? 4 : 1;
+    }
+
+    public f(Context context) {
+        this.f4002d = f3999e;
+        this.f4000a = context;
+        ActivityManager activityManager = (ActivityManager) context.getSystemService("activity");
+        this.f4001b = activityManager;
+        this.c = new C0165e(context.getResources().getDisplayMetrics(), 8);
+        if (Build.VERSION.SDK_INT < 26 || !activityManager.isLowRamDevice()) {
+            return;
+        }
+        this.f4002d = CropImageView.DEFAULT_ASPECT_RATIO;
+    }
+}

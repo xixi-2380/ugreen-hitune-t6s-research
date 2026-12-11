@@ -1,0 +1,124 @@
+package org.conscrypt;
+
+import java.io.IOException;
+import java.net.InetAddress;
+import java.net.Socket;
+import javax.net.ssl.SSLServerSocket;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes5.dex */
+final class ConscryptServerSocket extends SSLServerSocket {
+    private boolean channelIdEnabled;
+    private final SSLParametersImpl sslParameters;
+    private boolean useEngineSocket;
+
+    public ConscryptServerSocket(SSLParametersImpl sSLParametersImpl) throws IOException {
+        this.sslParameters = sSLParametersImpl;
+    }
+
+    @Override // java.net.ServerSocket
+    public Socket accept() throws IOException {
+        AbstractConscryptSocket abstractConscryptSocketCreateEngineSocket = this.useEngineSocket ? Platform.createEngineSocket(this.sslParameters) : Platform.createFileDescriptorSocket(this.sslParameters);
+        abstractConscryptSocketCreateEngineSocket.setChannelIdEnabled(this.channelIdEnabled);
+        implAccept(abstractConscryptSocketCreateEngineSocket);
+        return abstractConscryptSocketCreateEngineSocket;
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public boolean getEnableSessionCreation() {
+        return this.sslParameters.getEnableSessionCreation();
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public String[] getEnabledCipherSuites() {
+        return this.sslParameters.getEnabledCipherSuites();
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public String[] getEnabledProtocols() {
+        return this.sslParameters.getEnabledProtocols();
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public boolean getNeedClientAuth() {
+        return this.sslParameters.getNeedClientAuth();
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public String[] getSupportedCipherSuites() {
+        return NativeCrypto.getSupportedCipherSuites();
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public String[] getSupportedProtocols() {
+        return NativeCrypto.getSupportedProtocols();
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public boolean getUseClientMode() {
+        return this.sslParameters.getUseClientMode();
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public boolean getWantClientAuth() {
+        return this.sslParameters.getWantClientAuth();
+    }
+
+    public boolean isChannelIdEnabled() {
+        return this.channelIdEnabled;
+    }
+
+    public void setChannelIdEnabled(boolean z10) {
+        this.channelIdEnabled = z10;
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public void setEnableSessionCreation(boolean z10) {
+        this.sslParameters.setEnableSessionCreation(z10);
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public void setEnabledCipherSuites(String[] strArr) {
+        this.sslParameters.setEnabledCipherSuites(strArr);
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public void setEnabledProtocols(String[] strArr) {
+        this.sslParameters.setEnabledProtocols(strArr);
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public void setNeedClientAuth(boolean z10) {
+        this.sslParameters.setNeedClientAuth(z10);
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public void setUseClientMode(boolean z10) {
+        this.sslParameters.setUseClientMode(z10);
+    }
+
+    public ConscryptServerSocket setUseEngineSocket(boolean z10) {
+        this.useEngineSocket = z10;
+        return this;
+    }
+
+    @Override // javax.net.ssl.SSLServerSocket
+    public void setWantClientAuth(boolean z10) {
+        this.sslParameters.setWantClientAuth(z10);
+    }
+
+    public ConscryptServerSocket(int i3, SSLParametersImpl sSLParametersImpl) throws IOException {
+        super(i3);
+        this.sslParameters = sSLParametersImpl;
+    }
+
+    public ConscryptServerSocket(int i3, int i10, SSLParametersImpl sSLParametersImpl) throws IOException {
+        super(i3, i10);
+        this.sslParameters = sSLParametersImpl;
+    }
+
+    public ConscryptServerSocket(int i3, int i10, InetAddress inetAddress, SSLParametersImpl sSLParametersImpl) throws IOException {
+        super(i3, i10, inetAddress);
+        this.sslParameters = sSLParametersImpl;
+    }
+}

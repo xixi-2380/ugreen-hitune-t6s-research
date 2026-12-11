@@ -1,0 +1,62 @@
+{
+  "purpose": "WS205 offline EQ resource validation only",
+  "baseline_sha256": "2fc43054a7986af067594c0b1af70ae9abd7aaff067d3427c3b0f1f9e29c61b3",
+  "patched_sha256": "3ba36cd61487682b971cca8f1f51cd9b23519702d8844e4d552121570906e591",
+  "edits": [
+    {
+      "offset": 0,
+      "before": "78",
+      "after": "7e"
+    },
+    {
+      "offset": 1,
+      "before": "f4",
+      "after": "2c"
+    },
+    {
+      "offset": 2,
+      "before": "9e",
+      "after": "5d"
+    },
+    {
+      "offset": 3,
+      "before": "6c",
+      "after": "d2"
+    },
+    {
+      "offset": 68,
+      "before": "64",
+      "after": "57"
+    },
+    {
+      "offset": 69,
+      "before": "c5",
+      "after": "ed"
+    },
+    {
+      "offset": 801881,
+      "before": "a5",
+      "after": "ad"
+    },
+    {
+      "offset": 801882,
+      "before": "35",
+      "after": "a1"
+    },
+    {
+      "offset": 801883,
+      "before": "e9",
+      "after": "81"
+    },
+    {
+      "offset": 801884,
+      "before": "be",
+      "after": "32"
+    },
+    {
+      "offset": 806118,
+      "before": "f3",
+      "after": "c3"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+package androidx.compose.animation.core;
+
+import androidx.compose.runtime.C0691n;
+import androidx.compose.runtime.InterfaceC0683j;
+import com.alibaba.fastjson.asm.Opcodes;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Lambda;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(k = 3, mv = {1, 8, 0}, xi = Opcodes.ARETURN)
+public final class TransitionKt$animateRect$1 extends Lambda implements p051dc.o {
+    public static final TransitionKt$animateRect$1 INSTANCE = new TransitionKt$animateRect$1();
+
+    public TransitionKt$animateRect$1() {
+        super(3);
+    }
+
+    public final O invoke(T t3, InterfaceC0683j interfaceC0683j, int i3) {
+        C0691n c0691n = (C0691n) interfaceC0683j;
+        c0691n.U(691336298);
+        O oW = AbstractC0374b.w(3, h0.f8250a);
+        c0691n.q(false);
+        return oW;
+    }
+
+    @Override // p051dc.o
+    public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2, Object obj3) {
+        return invoke((T) obj, (InterfaceC0683j) obj2, ((Number) obj3).intValue());
+    }
+}

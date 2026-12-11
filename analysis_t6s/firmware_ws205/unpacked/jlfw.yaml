@@ -1,0 +1,7 @@
+base-offset: 0
+chip-key: 9734
+entry-point: 100663552
+format: jl-new-fw
+spl:
+  compressed: true
+  file: top\uboot.boot

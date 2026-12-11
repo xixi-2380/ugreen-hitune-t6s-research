@@ -1,0 +1,130 @@
+{
+  "evidence_id": "ev_3d5e3631b871eebcca0fc911d83de4964b76a2d7a0e7107b8692dbe2a08cc3c0",
+  "subject": {
+    "name": "绿联声学_2.5.2.924.apk",
+    "digest": {
+      "sha256": "f4c62fa7053e7568870960368f5f10f038407ffdb8d0e4a7c39a8b01ff2f59df"
+    },
+    "local_path": "E:\\绿联\\绿联声学_2.5.2.924.apk",
+    "format": "apk",
+    "architecture": null
+  },
+  "provider": {
+    "id": "jadx",
+    "name": "JADX headless",
+    "version": "0.7.1"
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_android_method",
+  "parameters": {
+    "path": "E:\\绿联\\绿联声学_2.5.2.924.apk",
+    "class_name": "com.ugreen.webview.refactor.BluetoothController",
+    "method_name": "writeBuffer"
+  },
+  "raw_result": {
+    "server": {
+      "name": "rea-jadx-bridge",
+      "version": "7"
+    },
+    "bridge_sha256": "e5044a8312dd0731f53af3f095508b3e5cff54df6b971c95d4305e2f39b4fa30",
+    "jar_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+    "loaded": {
+      "state": "LOADED",
+      "apk_path": "C:\\Users\\x1767\\AppData\\Local\\Temp\\rea-android-2427bf34a9b7990281871eb3da635564\\target.apk",
+      "class_count": 25262,
+      "resource_count": 4726,
+      "threads": 1,
+      "resources": "full"
+    },
+    "calls": [
+      {
+        "operation": "rea_jvm_status",
+        "input": {},
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"engine_reported_version\":\"0.7.1\",\"available_processors\":14,\"java_version\":\"17.0.14\",\"max_heap_bytes\":8443133952,\"metadata_scope\":\"parsed_members\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "operation": "get_class_summary",
+        "input": {
+          "class_name": "com.ugreen.webview.refactor.BluetoothController"
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"methods\":[{\"is_constructor\":true,\"name\":\"\\u003cinit\\u003e\",\"def_pos\":0,\"signature\":\"\\u003cinit\\u003e(android.app.Activity, androidx.lifecycle.C, com.ugreen.webview.WebRepository, java.lang.String, boolean, com.ugreen.webview.refactor.WebLogService, dc.a, dc.a): void\",\"dex_descriptor\":\"(Landroid/app/Activity;Landroidx/lifecycle/C;Lcom/ugreen/webview/WebRepository;Ljava/lang/String;ZLcom/ugreen/webview/refactor/WebLogService;Ldc/a;Ldc/a;)V\"},{\"is_constructor\":true,\"name\":\"\\u003cinit\\u003e\",\"def_pos\":0,\"signature\":\"\\u003cinit\\u003e(android.app.Activity, androidx.lifecycle.C, com.ugreen.webview.WebRepository, java.lang.String, boolean, com.ugreen.webview.refactor.WebLogService, dc.a, dc.a, int, kotlin.jvm.internal.DefaultConstructorMarker): void\",\"dex_descriptor\":\"(Landroid/app/Activity;Landroidx/lifecycle/C;Lcom/ugreen/webview/WebRepository;Ljava/lang/String;ZLcom/ugreen/webview/refactor/WebLogService;Ldc/a;Ldc/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V\"},{\"is_constructor\":false,\"name\":\"_init_$lambda$0\",\"def_pos\":0,\"signature\":\"_init_$lambda$0(): kotlin.m\",\"dex_descriptor\":\"()Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"a\",\"def_pos\":0,\"signature\":\"a(com.ugreen.webview.refactor.BluetoothController): java.util.Map\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)Ljava/util/Map;\"},{\"is_constructor\":false,\"name\":\"access$getActivity$p\",\"def_pos\":0,\"signature\":\"access$getActivity$p(com.ugreen.webview.refactor.BluetoothController): android.app.Activity\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)Landroid/app/Activity;\"},{\"is_constructor\":false,\"name\":\"access$getAddress$p\",\"def_pos\":0,\"signature\":\"access$getAddress$p(com.ugreen.webview.refactor.BluetoothController): java.lang.String\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"access$getRepository$p\",\"def_pos\":0,\"signature\":\"access$getRepository$p(com.ugreen.webview.refactor.BluetoothController): com.ugreen.webview.WebRepository\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)Lcom/ugreen/webview/WebRepository;\"},{\"is_constructor\":false,\"name\":\"access$getSUUID\",\"def_pos\":0,\"signature\":\"access$getSUUID(com.ugreen.webview.refactor.BluetoothController): java.lang.String\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"access$handleSppRetry\",\"def_pos\":0,\"signature\":\"access$handleSppRetry(com.ugreen.webview.refactor.BluetoothController): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)V\"},{\"is_constructor\":false,\"name\":\"access$postInfo\",\"def_pos\":0,\"signature\":\"access$postInfo(com.ugreen.webview.refactor.BluetoothController, java.lang.String): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Ljava/lang/String;)V\"},{\"is_constructor\":false,\"name\":\"access$sppConnectSuccess\",\"def_pos\":0,\"signature\":\"access$sppConnectSuccess(com.ugreen.webview.refactor.BluetoothController): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)V\"},{\"is_constructor\":false,\"name\":\"access$startClassicSocket\",\"def_pos\":0,\"signature\":\"access$startClassicSocket(com.ugreen.webview.refactor.BluetoothController): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)V\"},{\"is_constructor\":false,\"name\":\"addBleEnableListener\",\"def_pos\":0,\"signature\":\"addBleEnableListener(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"addBleEnableListener$lambda$3\",\"def_pos\":0,\"signature\":\"addBleEnableListener$lambda$3(com.ugreen.webview.refactor.BluetoothController, boolean): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Z)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"b\",\"def_pos\":0,\"signature\":\"b(com.ugreen.webview.refactor.BluetoothController, com.ugreen.webview.refactor.RefactoredWebViewActivity, android.os.Message): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Lcom/ugreen/webview/refactor/RefactoredWebViewActivity;Landroid/os/Message;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"bleConnectStateUpdate\",\"def_pos\":0,\"signature\":\"bleConnectStateUpdate(java.lang.String, int): void\",\"dex_descriptor\":\"(Ljava/lang/String;I)V\"},{\"is_constructor\":false,\"name\":\"bleUnEnable\",\"def_pos\":0,\"signature\":\"bleUnEnable(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"bleUnEnableTip\",\"def_pos\":0,\"signature\":\"bleUnEnableTip(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"bleUnEnableTip$lambda$14\",\"def_pos\":0,\"signature\":\"bleUnEnableTip$lambda$14(com.ugreen.webview.refactor.BluetoothController): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)V\"},{\"is_constructor\":false,\"name\":\"blueToothConnect\",\"def_pos\":0,\"signature\":\"blueToothConnect(boolean): void\",\"dex_descriptor\":\"(Z)V\"},{\"is_constructor\":false,\"name\":\"btConnectStateUpdate\",\"def_pos\":0,\"signature\":\"btConnectStateUpdate(java.lang.String, int): void\",\"dex_descriptor\":\"(Ljava/lang/String;I)V\"},{\"is_constructor\":false,\"name\":\"c\",\"def_pos\":0,\"signature\":\"c(com.ugreen.webview.refactor.BluetoothController, kotlin.jvm.functions.Function1, int): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Lkotlin/jvm/functions/Function1;I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"connectOrPair\",\"def_pos\":0,\"signature\":\"connectOrPair(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"d\",\"def_pos\":0,\"signature\":\"d(): kotlin.m\",\"dex_descriptor\":\"()Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"deleteDeviceAndFinish\",\"def_pos\":0,\"signature\":\"deleteDeviceAndFinish(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"disconnect\",\"def_pos\":0,\"signature\":\"disconnect(com.ugreen.webview.PayloadBean): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/PayloadBean;)V\"},{\"is_constructor\":false,\"name\":\"doHandler\",\"def_pos\":0,\"signature\":\"doHandler(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"e\",\"def_pos\":0,\"signature\":\"e(com.ugreen.webview.refactor.BluetoothController, int[]): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;[I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"envInfo_delegate$lambda$1\",\"def_pos\":0,\"signature\":\"envInfo_delegate$lambda$1(com.ugreen.webview.refactor.BluetoothController): com.tencent.mmkv.MMKV\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)Lcom/tencent/mmkv/MMKV;\"},{\"is_constructor\":false,\"name\":\"f\",\"def_pos\":0,\"signature\":\"f(com.ugreen.webview.refactor.BluetoothController, boolean): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Z)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"finishFirstDeviceAddAttempt\",\"def_pos\":0,\"signature\":\"finishFirstDeviceAddAttempt(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"g\",\"def_pos\":0,\"signature\":\"g(int): kotlin.m\",\"dex_descriptor\":\"(I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"getConnectTrackOptions\",\"def_pos\":0,\"signature\":\"getConnectTrackOptions(): com.ugreen.track.b\",\"dex_descriptor\":\"()Lcom/ugreen/track/b;\"},{\"is_constructor\":false,\"name\":\"getDeviceName\",\"def_pos\":0,\"signature\":\"getDeviceName(): java.lang.String\",\"dex_descriptor\":\"()Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"getDeviceType\",\"def_pos\":0,\"signature\":\"getDeviceType(): java.lang.String\",\"dex_descriptor\":\"()Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"getEnvInfo\",\"def_pos\":0,\"signature\":\"getEnvInfo(): com.tencent.mmkv.MMKV\",\"dex_descriptor\":\"()Lcom/tencent/mmkv/MMKV;\"},{\"is_constructor\":false,\"name\":\"getInstructions\",\"def_pos\":0,\"signature\":\"getInstructions(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"getInstructionsAndNotify\",\"def_pos\":0,\"signature\":\"getInstructionsAndNotify(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"getLanguageCode\",\"def_pos\":0,\"signature\":\"getLanguageCode(): java.lang.String\",\"dex_descriptor\":\"()Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"getNUUID\",\"def_pos\":0,\"signature\":\"getNUUID(): java.lang.String\",\"dex_descriptor\":\"()Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"getSUUID\",\"def_pos\":0,\"signature\":\"getSUUID(): java.lang.String\",\"dex_descriptor\":\"()Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"getUuidMap\",\"def_pos\":0,\"signature\":\"getUuidMap(): java.util.Map\\u003c?, ?\\u003e\",\"dex_descriptor\":\"()Ljava/util/Map;\"},{\"is_constructor\":false,\"name\":\"getWUUID\",\"def_pos\":0,\"signature\":\"getWUUID(): java.lang.String\",\"dex_descriptor\":\"()Ljava/lang/String;\"},{\"is_constructor\":false,\"name\":\"gotoClassBand\",\"def_pos\":0,\"signature\":\"gotoClassBand(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"gotoClassBand$lambda$4\",\"def_pos\":0,\"signature\":\"gotoClassBand$lambda$4(int): kotlin.m\",\"dex_descriptor\":\"(I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"gotoConnectClass\",\"def_pos\":0,\"signature\":\"gotoConnectClass(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"gotoConnectSpp\",\"def_pos\":0,\"signature\":\"gotoConnectSpp(): boolean\",\"dex_descriptor\":\"()Z\"},{\"is_constructor\":false,\"name\":\"h\",\"def_pos\":0,\"signature\":\"h(com.ugreen.webview.refactor.BluetoothController): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)V\"},{\"is_constructor\":false,\"name\":\"handleSppRetry\",\"def_pos\":0,\"signature\":\"handleSppRetry(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"handlerInit\",\"def_pos\":0,\"signature\":\"handlerInit(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"handlerInit$lambda$13\",\"def_pos\":0,\"signature\":\"handlerInit$lambda$13(com.ugreen.webview.refactor.BluetoothController, com.ugreen.webview.refactor.RefactoredWebViewActivity, android.os.Message): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Lcom/ugreen/webview/refactor/RefactoredWebViewActivity;Landroid/os/Message;)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"i\",\"def_pos\":0,\"signature\":\"i(com.ugreen.webview.refactor.BluetoothController, kotlin.jvm.functions.Function1, int): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Lkotlin/jvm/functions/Function1;I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"isBle\",\"def_pos\":0,\"signature\":\"isBle(): boolean\",\"dex_descriptor\":\"()Z\"},{\"is_constructor\":false,\"name\":\"j\",\"def_pos\":0,\"signature\":\"j(com.ugreen.webview.refactor.BluetoothController, boolean): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Z)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"k\",\"def_pos\":0,\"signature\":\"k(com.ugreen.webview.refactor.BluetoothController): com.tencent.mmkv.MMKV\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)Lcom/tencent/mmkv/MMKV;\"},{\"is_constructor\":false,\"name\":\"markConnectStart\",\"def_pos\":0,\"signature\":\"markConnectStart(boolean): void\",\"dex_descriptor\":\"(Z)V\"},{\"is_constructor\":false,\"name\":\"notifyBleState\",\"def_pos\":0,\"signature\":\"notifyBleState(boolean): void\",\"dex_descriptor\":\"(Z)V\"},{\"is_constructor\":false,\"name\":\"notifyClassicState\",\"def_pos\":0,\"signature\":\"notifyClassicState(int): void\",\"dex_descriptor\":\"(I)V\"},{\"is_constructor\":false,\"name\":\"notifyConnectFail\",\"def_pos\":0,\"signature\":\"notifyConnectFail(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"onBatteryUpdate\",\"def_pos\":0,\"signature\":\"onBatteryUpdate(com.ugreen.webview.PayloadBean): void\",\"dex_descriptor\":\"(Lcom/ugreen/webview/PayloadBean;)V\"},{\"is_constructor\":false,\"name\":\"parseJsonString\",\"def_pos\":0,\"signature\":\"parseJsonString(java.lang.String): boolean\",\"dex_descriptor\":\"(Ljava/lang/String;)Z\"},{\"is_constructor\":false,\"name\":\"postBle\",\"def_pos\":0,\"signature\":\"postBle(java.lang.String): void\",\"dex_descriptor\":\"(Ljava/lang/String;)V\"},{\"is_constructor\":false,\"name\":\"postInfo\",\"def_pos\":0,\"signature\":\"postInfo(java.lang.String): void\",\"dex_descriptor\":\"(Ljava/lang/String;)V\"},{\"is_constructor\":false,\"name\":\"removeCallbacksAndMessages\",\"def_pos\":0,\"signature\":\"removeCallbacksAndMessages(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"rename\",\"def_pos\":0,\"signature\":\"rename(java.lang.String): void\",\"dex_descriptor\":\"(Ljava/lang/String;)V\"},{\"is_constructor\":false,\"name\":\"reportFirstDeviceAddState\",\"def_pos\":0,\"signature\":\"reportFirstDeviceAddState(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"sendBTData\",\"def_pos\":0,\"signature\":\"sendBTData(int[]): void\",\"dex_descriptor\":\"([I)V\"},{\"is_constructor\":false,\"name\":\"sendBatteryInfo\",\"def_pos\":0,\"signature\":\"sendBatteryInfo(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"sendBleData\",\"def_pos\":0,\"signature\":\"sendBleData(java.lang.String, int[]): void\",\"dex_descriptor\":\"(Ljava/lang/String;[I)V\"},{\"is_constructor\":false,\"name\":\"setTimeOutEvent\",\"def_pos\":0,\"signature\":\"setTimeOutEvent(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"sppConnectSuccess\",\"def_pos\":0,\"signature\":\"sppConnectSuccess(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"sppConnectSuccess$lambda$5\",\"def_pos\":0,\"signature\":\"sppConnectSuccess$lambda$5(com.ugreen.webview.refactor.BluetoothController, int[]): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;[I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"startBleNotify\",\"def_pos\":0,\"signature\":\"startBleNotify(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"startBleNotify$lambda$12\",\"def_pos\":0,\"signature\":\"startBleNotify$lambda$12(com.ugreen.webview.refactor.BluetoothController, boolean): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Z)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"startClassicSocket\",\"def_pos\":0,\"signature\":\"startClassicSocket(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"startEarphoneOta\",\"def_pos\":0,\"signature\":\"startEarphoneOta(java.lang.String, java.lang.String, java.lang.String, kotlin.jvm.functions.Function1): void\",\"dex_descriptor\":\"(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V\"},{\"is_constructor\":false,\"name\":\"startEarphoneOta$lambda$17\",\"def_pos\":0,\"signature\":\"startEarphoneOta$lambda$17(com.ugreen.webview.refactor.BluetoothController, kotlin.jvm.functions.Function1, int): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Lkotlin/jvm/functions/Function1;I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"startEarphoneOta$lambda$18\",\"def_pos\":0,\"signature\":\"startEarphoneOta$lambda$18(com.ugreen.webview.refactor.BluetoothController, kotlin.jvm.functions.Function1, int): kotlin.m\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;Lkotlin/jvm/functions/Function1;I)Lkotlin/m;\"},{\"is_constructor\":false,\"name\":\"toLogin\",\"def_pos\":0,\"signature\":\"toLogin(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"unpair\",\"def_pos\":0,\"signature\":\"unpair(): void\",\"dex_descriptor\":\"()V\"},{\"is_constructor\":false,\"name\":\"uuidMap_delegate$lambda$2\",\"def_pos\":0,\"signature\":\"uuidMap_delegate$lambda$2(com.ugreen.webview.refactor.BluetoothController): java.util.Map\",\"dex_descriptor\":\"(Lcom/ugreen/webview/refactor/BluetoothController;)Ljava/util/Map;\"},{\"is_constructor\":false,\"name\":\"writeBuffer\",\"def_pos\":0,\"signature\":\"writeBuffer(java.lang.String): void\",\"dex_descriptor\":\"(Ljava/lang/String;)V\"}],\"fields\":[{\"def_pos\":0,\"type\":\"long\",\"name\":\"TIME_OUT\"},{\"def_pos\":0,\"type\":\"int\",\"name\":\"TIME_OUT_CODE\"},{\"def_pos\":0,\"type\":\"android.app.Activity\",\"name\":\"activity\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"address\"},{\"def_pos\":0,\"type\":\"int\",\"name\":\"classicState\"},{\"def_pos\":0,\"type\":\"com.tencent.mmkv.MMKV\",\"name\":\"curInfoMkv\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"deviceName\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"deviceType\"},{\"def_pos\":0,\"type\":\"kotlin.Lazy\",\"name\":\"envInfo$delegate\"},{\"def_pos\":0,\"type\":\"com.ugreen.common.j\",\"name\":\"handler\"},{\"def_pos\":0,\"type\":\"boolean\",\"name\":\"isShowPage\"},{\"def_pos\":0,\"type\":\"java.lang.String\",\"name\":\"languageCode\"},{\"def_pos\":0,\"type\":\"java.lang.Integer\",\"name\":\"lastBleState\"},{\"def_pos\":0,\"type\":\"java.lang.Integer\",\"name\":\"lastClassicState\"},{\"def_pos\":0,\"type\":\"androidx.lifecycle.C\",\"name\":\"lifecycleOwner\"},{\"def_pos\":0,\"type\":\"com.ugreen.webview.refactor.WebLogService\",\"name\":\"log\"},{\"def_pos\":0,\"type\":\"int\",\"name\":\"maxSppRetry\"},{\"def_pos\":0,\"type\":\"dc.a\",\"name\":\"onSppGiveUp\"},{\"def_pos\":0,\"type\":\"boolean\",\"name\":\"pendingUserConnect\"},{\"def_pos\":0,\"type\":\"int\",\"name\":\"reConnectSppCount\"},{\"def_pos\":0,\"type\":\"com.ugreen.webview.WebRepository\",\"name\":\"repository\"},{\"def_pos\":0,\"type\":\"dc.a\",\"name\":\"syncBoxCallback\"},{\"def_pos\":0,\"type\":\"kotlin.Lazy\",\"name\":\"uuidMap$delegate\"}],\"raw_name\":\"com.ugreen.webview.refactor.BluetoothController\",\"method_count\":82,\"full_name\":\"com.ugreen.webview.refactor.BluetoothController\",\"field_count\":23,\"name\":\"BluetoothController\",\"inner_class_count\":3,\"inner_classes\":[\"com.ugreen.webview.refactor.BluetoothController.AnonymousClass1\",\"com.ugreen.webview.refactor.BluetoothController.AnonymousClass1\",\"com.ugreen.webview.refactor.BluetoothController.AnonymousClass1\"]}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "operation": "get_method_body",
+        "input": {
+          "class_name": "com.ugreen.webview.refactor.BluetoothController",
+          "method_name": "writeBuffer",
+          "overload_index": 0,
+          "smali_fallback": true
+        },
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"mode\":\"java\",\"class_name\":\"com.ugreen.webview.refactor.BluetoothController\",\"dex_descriptor\":\"(Ljava/lang/String;)V\",\"overload_count\":1,\"method_name\":\"writeBuffer\",\"overload_index\":0,\"full_name\":\"com.ugreen.webview.refactor.BluetoothController.writeBuffer\",\"fell_back\":false,\"markers\":[],\"body\":\"    public final void writeBuffer(String dataBuffer) {\\r\\n        kotlin.jvm.internal.h.g(dataBuffer, \\\"dataBuffer\\\");\\r\\n        try {\\r\\n            String strJ \\u003d F0.a.j(java.util.Base64.getDecoder().decode(dataBuffer));\\r\\n            this.log.d(\\\"writeBufferToBT earphoneDetailMessage decoder: \\\".concat(strJ));\\r\\n            if (isBle()) {\\r\\n                UUID uuid \\u003d ha.a.f30822a;\\r\\n                ha.a.h(this.address, F0.a.I(strJ), UUID.fromString(getSUUID()), UUID.fromString(getWUUID()));\\r\\n            } else {\\r\\n                J.c.h0(this.address, getSUUID(), F0.a.I(strJ));\\r\\n            }\\r\\n            Result.m708constructorimpl(kotlin.m.f33901a);\\r\\n        } catch (Throwable th) {\\r\\n            Result.m708constructorimpl(kotlin.f.a(th));\\r\\n        }\\r\\n    }\"}"
+            }
+          ],
+          "isError": false
+        }
+      }
+    ]
+  },
+  "normalized_result": {
+    "engine": {
+      "name": "jadx-headless-mcp",
+      "version": "0.7.1",
+      "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+      "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+      "worker_count": 1,
+      "heap_limit_mib": 8052
+    },
+    "class_name": "com.ugreen.webview.refactor.BluetoothController",
+    "method": {
+      "name": "writeBuffer",
+      "reported_signature": "writeBuffer(java.lang.String): void",
+      "overload_index": 0,
+      "is_constructor": false,
+      "dex_descriptor": "(Ljava/lang/String;)V"
+    },
+    "overload_count": 1,
+    "representation": "java",
+    "body_status": "available",
+    "fell_back": false,
+    "markers": [],
+    "source": {
+      "status": "complete",
+      "text": "    public final void writeBuffer(String dataBuffer) {\r\n        kotlin.jvm.internal.h.g(dataBuffer, \"dataBuffer\");\r\n        try {\r\n            String strJ = F0.a.j(java.util.Base64.getDecoder().decode(dataBuffer));\r\n            this.log.d(\"writeBufferToBT earphoneDetailMessage decoder: \".concat(strJ));\r\n            if (isBle()) {\r\n                UUID uuid = ha.a.f30822a;\r\n                ha.a.h(this.address, F0.a.I(strJ), UUID.fromString(getSUUID()), UUID.fromString(getWUUID()));\r\n            } else {\r\n                J.c.h0(this.address, getSUUID(), F0.a.I(strJ));\r\n            }\r\n            Result.m708constructorimpl(kotlin.m.f33901a);\r\n        } catch (Throwable th) {\r\n            Result.m708constructorimpl(kotlin.f.a(th));\r\n        }\r\n    }",
+      "reported_total_bytes": null
+    }
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Static decompiler observations do not establish runtime behavior; the APK is never executed.",
+    "Method signatures use provider display types; DEX prototypes come from frozen JADX metadata. Display names may be aliases, and overload indices are local to this engine and artifact.",
+    "Class inventories use parsed metadata before code generation, including synthetic members that may be omitted from decompiled source. Source positions remain unknown.",
+    "Incoming reference totals count JADX using nodes. Direct invoke entries within a using method report raw DEX code-unit offsets and method indexes, but coverage is limited to those nodes and directly matched invokes; it does not establish every possible dynamic or reflective call site.",
+    "Manifest summaries are parsed once by REA's bridge from the exact root AndroidManifest.xml resource, using namespace-aware XML attributes; decoded XML is retained. APK signatures, split APKs, native libraries and Android runtime capture are not verified by this provider."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": []
+}

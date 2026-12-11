@@ -1,0 +1,10 @@
+package com.aliyun.alink.linksdk.alcs.lpbs.component.cloud;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+public interface ILpbsCloudProxyListener {
+    public static final int ERROR_CODE_FAILD_UNKNOWN = 1;
+    public static final int ERROR_CODE_SUCCESS = 0;
+
+    void onComplete(int i3, Object obj);
+}

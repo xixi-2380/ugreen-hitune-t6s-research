@@ -1,0 +1,42 @@
+package com.aliyun.alink.linksdk.alcs.lpbs.data;
+
+import android.text.TextUtils;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+public class PalDeviceInfo {
+    public String deviceId;
+    public String ip;
+    public String mac;
+    public String productModel;
+
+    public PalDeviceInfo(String str, String str2) {
+        this(str, str2, null);
+    }
+
+    public String getDevId() {
+        if (TextUtils.isEmpty(this.productModel)) {
+            return this.deviceId;
+        }
+        return this.productModel + this.deviceId;
+    }
+
+    public String getPkDnChangeDevId(String str) {
+        return getDevId() + str;
+    }
+
+    public String toString() {
+        return this.productModel + this.deviceId;
+    }
+
+    public PalDeviceInfo(String str, String str2, String str3) {
+        this(str, str2, str3, null);
+    }
+
+    public PalDeviceInfo(String str, String str2, String str3, String str4) {
+        this.productModel = str;
+        this.deviceId = str2;
+        this.ip = str3;
+        this.mac = str4;
+    }
+}

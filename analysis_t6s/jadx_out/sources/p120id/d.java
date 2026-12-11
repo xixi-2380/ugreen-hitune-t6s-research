@@ -1,0 +1,318 @@
+package p120id;
+
+import com.facebook.react.views.textinput.ReactEditTextInputConnectionWrapper;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes5.dex */
+public abstract class d {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final Map f31166a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public static final Map f31167b;
+    public static final Map c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final Map f31168d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public static final Map f31169e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public static final Map f31170f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public static final Map f31171g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public static final Map f31172h;
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public static final Map f31173i;
+    public static final Map j;
+
+    static {
+        HashMap mapR = androidx.media3.common.d.r(" ", "&nbsp;", "¡", "&iexcl;");
+        mapR.put("¢", "&cent;");
+        mapR.put("£", "&pound;");
+        mapR.put("¤", "&curren;");
+        mapR.put("¥", "&yen;");
+        mapR.put("¦", "&brvbar;");
+        mapR.put("§", "&sect;");
+        mapR.put("¨", "&uml;");
+        mapR.put("©", "&copy;");
+        mapR.put("ª", "&ordf;");
+        mapR.put("«", "&laquo;");
+        mapR.put("¬", "&not;");
+        mapR.put("\u00ad", "&shy;");
+        mapR.put("®", "&reg;");
+        mapR.put("¯", "&macr;");
+        mapR.put("°", "&deg;");
+        mapR.put("±", "&plusmn;");
+        mapR.put("²", "&sup2;");
+        mapR.put("³", "&sup3;");
+        mapR.put("´", "&acute;");
+        mapR.put("µ", "&micro;");
+        mapR.put("¶", "&para;");
+        mapR.put("·", "&middot;");
+        mapR.put("¸", "&cedil;");
+        mapR.put("¹", "&sup1;");
+        mapR.put("º", "&ordm;");
+        mapR.put("»", "&raquo;");
+        mapR.put("¼", "&frac14;");
+        mapR.put("½", "&frac12;");
+        mapR.put("¾", "&frac34;");
+        mapR.put("¿", "&iquest;");
+        mapR.put("À", "&Agrave;");
+        mapR.put("Á", "&Aacute;");
+        mapR.put("Â", "&Acirc;");
+        mapR.put("Ã", "&Atilde;");
+        mapR.put("Ä", "&Auml;");
+        mapR.put("Å", "&Aring;");
+        mapR.put("Æ", "&AElig;");
+        mapR.put("Ç", "&Ccedil;");
+        mapR.put("È", "&Egrave;");
+        mapR.put("É", "&Eacute;");
+        mapR.put("Ê", "&Ecirc;");
+        mapR.put("Ë", "&Euml;");
+        mapR.put("Ì", "&Igrave;");
+        mapR.put("Í", "&Iacute;");
+        mapR.put("Î", "&Icirc;");
+        mapR.put("Ï", "&Iuml;");
+        mapR.put("Ð", "&ETH;");
+        mapR.put("Ñ", "&Ntilde;");
+        mapR.put("Ò", "&Ograve;");
+        mapR.put("Ó", "&Oacute;");
+        mapR.put("Ô", "&Ocirc;");
+        mapR.put("Õ", "&Otilde;");
+        mapR.put("Ö", "&Ouml;");
+        mapR.put("×", "&times;");
+        mapR.put("Ø", "&Oslash;");
+        mapR.put("Ù", "&Ugrave;");
+        mapR.put("Ú", "&Uacute;");
+        mapR.put("Û", "&Ucirc;");
+        mapR.put("Ü", "&Uuml;");
+        mapR.put("Ý", "&Yacute;");
+        mapR.put("Þ", "&THORN;");
+        mapR.put("ß", "&szlig;");
+        mapR.put("à", "&agrave;");
+        mapR.put("á", "&aacute;");
+        mapR.put("â", "&acirc;");
+        mapR.put("ã", "&atilde;");
+        mapR.put("ä", "&auml;");
+        mapR.put("å", "&aring;");
+        mapR.put("æ", "&aelig;");
+        mapR.put("ç", "&ccedil;");
+        mapR.put("è", "&egrave;");
+        mapR.put("é", "&eacute;");
+        mapR.put("ê", "&ecirc;");
+        mapR.put("ë", "&euml;");
+        mapR.put("ì", "&igrave;");
+        mapR.put("í", "&iacute;");
+        mapR.put("î", "&icirc;");
+        mapR.put("ï", "&iuml;");
+        mapR.put("ð", "&eth;");
+        mapR.put("ñ", "&ntilde;");
+        mapR.put("ò", "&ograve;");
+        mapR.put("ó", "&oacute;");
+        mapR.put("ô", "&ocirc;");
+        mapR.put("õ", "&otilde;");
+        mapR.put("ö", "&ouml;");
+        mapR.put("÷", "&divide;");
+        mapR.put("ø", "&oslash;");
+        mapR.put("ù", "&ugrave;");
+        mapR.put("ú", "&uacute;");
+        mapR.put("û", "&ucirc;");
+        mapR.put("ü", "&uuml;");
+        mapR.put("ý", "&yacute;");
+        mapR.put("þ", "&thorn;");
+        mapR.put("ÿ", "&yuml;");
+        Map mapUnmodifiableMap = Collections.unmodifiableMap(mapR);
+        f31166a = mapUnmodifiableMap;
+        f31167b = Collections.unmodifiableMap(a(mapUnmodifiableMap));
+        HashMap mapR2 = androidx.media3.common.d.r("ƒ", "&fnof;", "Α", "&Alpha;");
+        mapR2.put("Β", "&Beta;");
+        mapR2.put("Γ", "&Gamma;");
+        mapR2.put("Δ", "&Delta;");
+        mapR2.put("Ε", "&Epsilon;");
+        mapR2.put("Ζ", "&Zeta;");
+        mapR2.put("Η", "&Eta;");
+        mapR2.put("Θ", "&Theta;");
+        mapR2.put("Ι", "&Iota;");
+        mapR2.put("Κ", "&Kappa;");
+        mapR2.put("Λ", "&Lambda;");
+        mapR2.put("Μ", "&Mu;");
+        mapR2.put("Ν", "&Nu;");
+        mapR2.put("Ξ", "&Xi;");
+        mapR2.put("Ο", "&Omicron;");
+        mapR2.put("Π", "&Pi;");
+        mapR2.put("Ρ", "&Rho;");
+        mapR2.put("Σ", "&Sigma;");
+        mapR2.put("Τ", "&Tau;");
+        mapR2.put("Υ", "&Upsilon;");
+        mapR2.put("Φ", "&Phi;");
+        mapR2.put("Χ", "&Chi;");
+        mapR2.put("Ψ", "&Psi;");
+        mapR2.put("Ω", "&Omega;");
+        mapR2.put("α", "&alpha;");
+        mapR2.put("β", "&beta;");
+        mapR2.put("γ", "&gamma;");
+        mapR2.put("δ", "&delta;");
+        mapR2.put("ε", "&epsilon;");
+        mapR2.put("ζ", "&zeta;");
+        mapR2.put("η", "&eta;");
+        mapR2.put("θ", "&theta;");
+        mapR2.put("ι", "&iota;");
+        mapR2.put("κ", "&kappa;");
+        mapR2.put("λ", "&lambda;");
+        mapR2.put("μ", "&mu;");
+        mapR2.put("ν", "&nu;");
+        mapR2.put("ξ", "&xi;");
+        mapR2.put("ο", "&omicron;");
+        mapR2.put("π", "&pi;");
+        mapR2.put("ρ", "&rho;");
+        mapR2.put("ς", "&sigmaf;");
+        mapR2.put("σ", "&sigma;");
+        mapR2.put("τ", "&tau;");
+        mapR2.put("υ", "&upsilon;");
+        mapR2.put("φ", "&phi;");
+        mapR2.put("χ", "&chi;");
+        mapR2.put("ψ", "&psi;");
+        mapR2.put("ω", "&omega;");
+        mapR2.put("ϑ", "&thetasym;");
+        mapR2.put("ϒ", "&upsih;");
+        mapR2.put("ϖ", "&piv;");
+        mapR2.put("•", "&bull;");
+        mapR2.put("…", "&hellip;");
+        mapR2.put("′", "&prime;");
+        mapR2.put("″", "&Prime;");
+        mapR2.put("‾", "&oline;");
+        mapR2.put("⁄", "&frasl;");
+        mapR2.put("℘", "&weierp;");
+        mapR2.put("ℑ", "&image;");
+        mapR2.put("ℜ", "&real;");
+        mapR2.put("™", "&trade;");
+        mapR2.put("ℵ", "&alefsym;");
+        mapR2.put("←", "&larr;");
+        mapR2.put("↑", "&uarr;");
+        mapR2.put("→", "&rarr;");
+        mapR2.put("↓", "&darr;");
+        mapR2.put("↔", "&harr;");
+        mapR2.put("↵", "&crarr;");
+        mapR2.put("⇐", "&lArr;");
+        mapR2.put("⇑", "&uArr;");
+        mapR2.put("⇒", "&rArr;");
+        mapR2.put("⇓", "&dArr;");
+        mapR2.put("⇔", "&hArr;");
+        mapR2.put("∀", "&forall;");
+        mapR2.put("∂", "&part;");
+        mapR2.put("∃", "&exist;");
+        mapR2.put("∅", "&empty;");
+        mapR2.put("∇", "&nabla;");
+        mapR2.put("∈", "&isin;");
+        mapR2.put("∉", "&notin;");
+        mapR2.put("∋", "&ni;");
+        mapR2.put("∏", "&prod;");
+        mapR2.put("∑", "&sum;");
+        mapR2.put("−", "&minus;");
+        mapR2.put("∗", "&lowast;");
+        mapR2.put("√", "&radic;");
+        mapR2.put("∝", "&prop;");
+        mapR2.put("∞", "&infin;");
+        mapR2.put("∠", "&ang;");
+        mapR2.put("∧", "&and;");
+        mapR2.put("∨", "&or;");
+        mapR2.put("∩", "&cap;");
+        mapR2.put("∪", "&cup;");
+        mapR2.put("∫", "&int;");
+        mapR2.put("∴", "&there4;");
+        mapR2.put("∼", "&sim;");
+        mapR2.put("≅", "&cong;");
+        mapR2.put("≈", "&asymp;");
+        mapR2.put("≠", "&ne;");
+        mapR2.put("≡", "&equiv;");
+        mapR2.put("≤", "&le;");
+        mapR2.put("≥", "&ge;");
+        mapR2.put("⊂", "&sub;");
+        mapR2.put("⊃", "&sup;");
+        mapR2.put("⊄", "&nsub;");
+        mapR2.put("⊆", "&sube;");
+        mapR2.put("⊇", "&supe;");
+        mapR2.put("⊕", "&oplus;");
+        mapR2.put("⊗", "&otimes;");
+        mapR2.put("⊥", "&perp;");
+        mapR2.put("⋅", "&sdot;");
+        mapR2.put("⌈", "&lceil;");
+        mapR2.put("⌉", "&rceil;");
+        mapR2.put("⌊", "&lfloor;");
+        mapR2.put("⌋", "&rfloor;");
+        mapR2.put("〈", "&lang;");
+        mapR2.put("〉", "&rang;");
+        mapR2.put("◊", "&loz;");
+        mapR2.put("♠", "&spades;");
+        mapR2.put("♣", "&clubs;");
+        mapR2.put("♥", "&hearts;");
+        mapR2.put("♦", "&diams;");
+        mapR2.put("Œ", "&OElig;");
+        mapR2.put("œ", "&oelig;");
+        mapR2.put("Š", "&Scaron;");
+        mapR2.put("š", "&scaron;");
+        mapR2.put("Ÿ", "&Yuml;");
+        mapR2.put("ˆ", "&circ;");
+        mapR2.put("˜", "&tilde;");
+        mapR2.put("\u2002", "&ensp;");
+        mapR2.put("\u2003", "&emsp;");
+        mapR2.put("\u2009", "&thinsp;");
+        mapR2.put("\u200c", "&zwnj;");
+        mapR2.put("\u200d", "&zwj;");
+        mapR2.put("\u200e", "&lrm;");
+        mapR2.put("\u200f", "&rlm;");
+        mapR2.put("–", "&ndash;");
+        mapR2.put("—", "&mdash;");
+        mapR2.put("‘", "&lsquo;");
+        mapR2.put("’", "&rsquo;");
+        mapR2.put("‚", "&sbquo;");
+        mapR2.put("“", "&ldquo;");
+        mapR2.put("”", "&rdquo;");
+        mapR2.put("„", "&bdquo;");
+        mapR2.put("†", "&dagger;");
+        mapR2.put("‡", "&Dagger;");
+        mapR2.put("‰", "&permil;");
+        mapR2.put("‹", "&lsaquo;");
+        mapR2.put("›", "&rsaquo;");
+        mapR2.put("€", "&euro;");
+        Map mapUnmodifiableMap2 = Collections.unmodifiableMap(mapR2);
+        c = mapUnmodifiableMap2;
+        f31168d = Collections.unmodifiableMap(a(mapUnmodifiableMap2));
+        HashMap mapR3 = androidx.media3.common.d.r("\"", "&quot;", "&", "&amp;");
+        mapR3.put("<", "&lt;");
+        mapR3.put(">", "&gt;");
+        Map mapUnmodifiableMap3 = Collections.unmodifiableMap(mapR3);
+        f31169e = mapUnmodifiableMap3;
+        f31170f = Collections.unmodifiableMap(a(mapUnmodifiableMap3));
+        HashMap map = new HashMap();
+        map.put("'", "&apos;");
+        Map mapUnmodifiableMap4 = Collections.unmodifiableMap(map);
+        f31171g = mapUnmodifiableMap4;
+        f31172h = Collections.unmodifiableMap(a(mapUnmodifiableMap4));
+        HashMap mapR4 = androidx.media3.common.d.r("\b", "\\b", ReactEditTextInputConnectionWrapper.NEWLINE_RAW_VALUE, "\\n");
+        mapR4.put("\t", "\\t");
+        mapR4.put("\f", "\\f");
+        mapR4.put("\r", "\\r");
+        Map mapUnmodifiableMap5 = Collections.unmodifiableMap(mapR4);
+        f31173i = mapUnmodifiableMap5;
+        j = Collections.unmodifiableMap(a(mapUnmodifiableMap5));
+    }
+
+    public static HashMap a(Map map) {
+        HashMap map2 = new HashMap();
+        for (Map.Entry entry : map.entrySet()) {
+            map2.put(entry.getValue(), entry.getKey());
+        }
+        return map2;
+    }
+}

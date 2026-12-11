@@ -1,0 +1,23 @@
+package com.facebook.cache.common;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+public enum CacheErrorLogger$CacheErrorCategory {
+    READ_DECODE,
+    READ_FILE,
+    READ_FILE_NOT_FOUND,
+    READ_INVALID_ENTRY,
+    WRITE_ENCODE,
+    WRITE_CREATE_TEMPFILE,
+    WRITE_UPDATE_FILE_NOT_FOUND,
+    WRITE_RENAME_FILE_TEMPFILE_NOT_FOUND,
+    WRITE_RENAME_FILE_TEMPFILE_PARENT_NOT_FOUND,
+    WRITE_RENAME_FILE_OTHER,
+    WRITE_CREATE_DIR,
+    WRITE_CALLBACK_ERROR,
+    WRITE_INVALID_ENTRY,
+    DELETE_FILE,
+    EVICTION,
+    GENERIC_IO,
+    OTHER
+}

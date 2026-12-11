@@ -1,0 +1,9 @@
+package io.mimi.sdk.profile.usecase;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes4.dex */
+public final class o extends q {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final o f32025a = new o();
+}

@@ -1,0 +1,16 @@
+{
+  "artifact": "T6s-Studio-0.2.10.apk",
+  "sha256": "ccf95af39b397cf0aa469a061f5d8442f3835a61106887104e6f5bac4bb8fe02",
+  "size": 99095,
+  "tested": [
+    "protocol CoreTest",
+    "profile model",
+    "JS syntax",
+    "APK signature",
+    "browser profile execution with simulated firmware readback"
+  ],
+  "device_write_validation": "not performed; handset offline",
+  "usb_handoff_device_validation": "not performed; Windows read-only API checked separately",
+  "source_archive": "T6s-Studio-0.2.10-source.zip",
+  "source_sha256": "edba3b75b639412141494d3a312d6c26f612e2d8e89c488b455dfbe3a8c9c33a"
+}

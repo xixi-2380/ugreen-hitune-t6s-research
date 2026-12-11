@@ -1,0 +1,31 @@
+package p071f2;
+
+import android.os.Handler;
+import android.os.Looper;
+import java.util.concurrent.Executor;
+
+/* JADX INFO: compiled from: r8-map-id-3dd4320b6ab62406cd164f4be7859b0acef9c38969c8a4cfd9184016696c1ba9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class e implements Executor {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ int f30294a;
+
+    @Override // java.util.concurrent.Executor
+    public final void execute(Runnable runnable) {
+        switch (this.f30294a) {
+            case 0:
+                n.f().post(runnable);
+                break;
+            case 1:
+                runnable.run();
+                break;
+            case 2:
+                new Thread(runnable).start();
+                break;
+            default:
+                new Handler(Looper.getMainLooper()).post(runnable);
+                break;
+        }
+    }
+}

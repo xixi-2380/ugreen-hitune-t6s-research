@@ -1,0 +1,7 @@
+**/__pycache__/
+**/node_modules/
+**/build/
+*.keystore
+*.jks
+.env
+.env.*
